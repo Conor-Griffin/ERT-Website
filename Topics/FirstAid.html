@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./topic.css">
+    <style>
+    
+    </style>
+    <script src="script.js"defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+        <header>
+             <div id=menuButton class="menu-icon" onclick="toggleMenu()">☰</div>
+         <nav id="menu" class="hidden">
+        <a href="../index.html">Home</a>
+
+    <div class="menu-group">
+        <div class="menu-title-row">
+            <a href="./FirstAid.html" class="menu-main-link">First Aid</a>
+            <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+        </div>
+
+        <div class="submenu">
+            <a href="./FirstAid.html#primary-survey">Primary Survey</a>
+            <a href="./FirstAid.html#vital-signs-survey">Vital Signs Survey</a>
+            <a href="./FirstAid.html#secondary-survey">Secondary Survey</a>
+            <a href="./FirstAid.html#oxygen-position-reassurance">Oxygen, Position, Reassurance</a>
+            <a href="./FirstAid.html#first-aid-quiz">First Aid Quiz</a>
+        </div>
+    </div>
+
+    <div class="menu-group">
+       <div class="menu-title-row">
+           <a href="./FF.html" class="menu-main-link">Firefighting</a>
+           <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+       </div>
+       <div class="submenu">
+           <a href="./FF.html#fire-tetrahedron">Fire Tetrahedron</a>
+           <a href="./FF.html#fire-spread">Fire Spread</a>
+           <a href="./FF.html#classes-of-fire">Classes of Fire</a>
+           <a href="./FF.html#fire-terminology">Fire Terminology</a>
+           <a href="./FF.html#methods-of-extinguishment">Methods of Extinguishment</a>
+           <a href="./FF.html#fire-extinguisher-types">Fire Extinguisher Types</a>
+           <a href="./FF.html#firefighting-strategies">Firefighting Strategies and RECEO-VES</a>
+           <a href="./FF.html#pump-operations">Pump Operations</a>
+           <a href="./FF.html#firefighting-quiz">Firefighting Quiz</a>
+       </div>
+    </div>
+
+        <div class="menu-group">
+       <div class="menu-title-row">
+           <a href="./VerticalRescue.html" class="menu-main-link">Vertical Rescue</a>
+           <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+       </div>
+       <div class="submenu">
+           <a href="./VerticalRescue.html#response-preparation">Response preparation</a>
+           <a href="./VerticalRescue.html#hardware-and-software">Hardware and Software</a>
+           <a href="./VerticalRescue.html#scene-assessment">Scene assessment</a>
+           <a href="./VerticalRescue.html#establish-a-rescue-system">Establish a rescue system and ARCHER checks</a>
+           <a href="./VerticalRescue.html#perform-rescue">Perform rescue</a>
+           <a href="./VerticalRescue.html#conclude-rescue-operations">Conclude Rescue Operations</a>
+           <a href="./VerticalRescue.html#vertical-rescue-quiz">Vertical Rescue Quiz</a>
+       </div>
+    </div>
+
+        <div class="menu-group">
+       <div class="menu-title-row">
+           <a href="./RoadCrashRescue.html" class="menu-main-link">Road Crash Rescue</a>
+           <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+       </div>
+       <div class="submenu">
+           <a href="./RoadCrashRescue.html#preparation">Preparation</a>
+           <a href="./RoadCrashRescue.html#response">Response</a>
+           <a href="./RoadCrashRescue.html#incident-management">Incident management</a>
+           <a href="./RoadCrashRescue.html#gain-access">Gain access</a>
+           <a href="./RoadCrashRescue.html#emergency-care">Emergency care</a>
+           <a href="./RoadCrashRescue.html#disentanglement">Disentanglement</a>
+           <a href="./RoadCrashRescue.html#removal-and-transfer">Removal and transfer</a>
+           <a href="./RoadCrashRescue.html#termination">Termination</a>
+           <a href="./RoadCrashRescue.html#road-crash-rescue-quiz">Road Crash Rescue Quiz</a>
+       </div>
+    </div>
+
+            <div class="menu-group">
+       <div class="menu-title-row">
+           <a href="./ConfinedSpaceRescue.html" class="menu-main-link">Confined Space Rescue</a>
+           <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+       </div>
+       <div class="submenu">
+           <a href="./ConfinedSpaceRescue.html#what-is-a-confined-space">What is a confined space?</a>
+           <a href="./ConfinedSpaceRescue.html#confined-space-atmosphere">Dangers of confined space atmosphere</a>
+           <a href="./ConfinedSpaceRescue.html#gas-table">Noxious gas table</a>
+           <a href="./ConfinedSpaceRescue.html#testing-and-making-the-atmosphere-safe">Testing and making the atmosphere safe</a>
+           <a href="./ConfinedSpaceRescue.html#rescue-systems">Rescue systems</a>
+           <a href="./ConfinedSpaceRescue.html#confined-space-rescue-quiz">Confined Space Rescue Quiz</a>
+       </div>
+    </div>
+
+              <div class="menu-group">
+       <div class="menu-title-row">
+           <a href="./HAZMAT.html" class="menu-main-link">HAZMAT</a>
+           <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+       </div>
+       <div class="submenu">
+           <a href="./HAZMAT.html#initial-response">Initial response</a>
+           <a href="./HAZMAT.html#EIP-and-Hazchem-code">EIP and HAZCHEM code</a>
+           <a href="./HAZMAT.html#first-strike-action">First strike action</a>
+           <a href="./HAZMAT.html#decontamination">Decontamination</a>
+           <a href="./HAZMAT.html#hazard-classes">Hazard classes</a>
+           <a href="./HAZMAT.html#hazmat-quiz">HAZMAT Quiz</a>
+       </div>
+    </div>
+
+                  <div class="menu-group">
+       <div class="menu-title-row">
+           <a href="./BA.html" class="menu-main-link">Breathing Apparatus</a>
+           <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+       </div>
+       <div class="submenu">
+           <a href="./BA.html#components-of-scba">Components of SCBA</a>
+           <a href="./BA.html#scba-pressure-checks">SCBA pressure checks</a>
+           <a href="./BA.html#ECO-duties">ECO duties</a>
+           <a href="./BA.html#when-is-ba-required">When is BA required? (HOTS)</a>
+           <a href="./BA.html#rules-of-ba">Rules of BA (METOPDOG)</a>
+           <a href="./BA.html#ba-quiz">Breathing Apparatus Quiz</a>
+       </div>
+    </div>
+    </nav>
+
+      <h1>First Aid</h1>
+
+      <div class="SearchBar">
+     <i class="fa-solid fa-magnifying-glass search-icon" onclick="toggleSearch()"></i>
+    <input type="text" id="searchInput" placeholder="Search..."onkeyup="searchPage()" class="hidden-search">
+  </div>
+        </header>
+    <div class="container">
+
+<p><h2>4 Point Plan:</h2>
+    <ol>
+        <li>Primary survey (DRSABCD)</li>
+        <li>Vital sign survey</li>
+        <li>Secondary survey (Head to toe)</li>
+        <li>Oxygen, Position, Reassurance</li>
+    </ol>
+</p>
+
+     <img src="../assets/images/firstaid.png" alt="AVPU" width="400" class="float-img-right">
+    <p><h3 id="primary-survey">1. Primary Survey (DRSABCDE):</h3>
+    <ul>
+        <li>Danger: to self, others and patient. What might have caused their state?</li>
+        <li>Response COWS and AVPU</li>
+        <li>Send for help</li>
+        <li>Airway: clear and open airway, recovery position. To open airway: jaw thrust, head tilt</li>
+        <li>Breathing: check for 2 breaths in 10s. Look, listen, feel.</li>
+        <li>Circulation or CPR: check for pulse, control bleeding. For CPR: 30 compressions 2 breaths - use BVM</li>
+        <li>Defibrillation or Disability: apply defibrillator ASAP (if unconscious, not breathing), briefly interrupt CPR to allow defib to analyze rhythm</li>
+        <li>Environment or Exposure: protect from elements, consider HAZMAT</li>
+    </ul></p>
+<p>Response Assessment - COWS and AVPU:
+    <ul>
+        <li>Can you see me?</li>
+        <li>Open your eyes</li>
+        <li>What is your name?</li>
+        <li>Squeeze my hand</li>
+        <li>AVPU: Alert, Verbal, Pain responsive, Unresponsive</li>
+    </ul></p>
+
+<p>
+<h3 id="vital-sign-survey">2. Vital Sign Survey, typical normal values:</h3>
+    <ul>
+        <li>Pulse: 60-100 bpm</li>
+        <li>Respirations: 12-20 breaths/min</li>
+        <li>Blood Pressure: 120/80 mmHg</li>
+        <li>Temperature: 36.5-37.2°C</li>
+        <li>Oxygen Saturation: 94-100%</li>
+        <li>Blood Glucose Level: 4-8 mmol/L</li>
+        <li>Pupil Size and Reactivity: 2-4 mm, PEARL (pupils equal and reactive to light)</li>
+        <li>Capillary Refill Time: < 2-3 seconds</li>
+    </ul>
+  </p>
+
+
+<h3 id="secondary-survey">3. Secondary Survey</h3>
+<p>Head to Toe Assessment including Inspection, Palpation, Auscultation.
+<ul>
+    <li>Inspect: Look for any visible injuries, bleeding, deformities, abnormalities or pain.</li>
+    <li>Palpate: Feel for any tenderness, swelling, or unusual masses.</li>
+    <li>Auscultate: Listen to breath sounds, heart sounds, and bowel sounds.</li>
+    <li>Compare: Look for any differences between the left and right sides of the body.</li>
+    <li>Functional Assessment: Get the casualty to push and pull against your hands to check for strength, and to wiggle fingers and toes to check for sensation.</li>
+    <li>Check for any medical alert jewellery or tattoos.</li>
+    <li>Minimise neck movement if spinal injury is suspected.</li>
+</ul>
+</p>
+
+<p>Pain Assessment - OPQRST:
+    <ul>
+        <li>Onset/origin</li>
+        <li>Provoking factors</li>
+        <li>Quality: sharp, dull, throbbing</li>
+        <li>Region/radiating areas</li>
+        <li>Severity, 1-10</li>
+        <li>Time</li>
+    </ul>
+</p>
+<p>Patient Handover - SAMPLE, ask if possible, or get information from bystanders:
+    <ul>
+        <li>Signs and Symptoms</li>
+        <li>Allergies</li>
+        <li>Medications</li>
+        <li>Past Medical History</li>
+        <li>Last Oral Intake - last ins and outs</li>
+        <li>Events Leading up to</li>
+    </ul>
+</p>
+<h3 id="oxygen-position-reassurance">4. Oxygen, Position, Reassurance:</h3>
+<p>Provide supplemental oxygen if available and indicated. Typically ~15 L/min</p>
+<p>Position the patient accordingly to maximise breathing, circulation, comfort, injury management:
+  <ul>
+    <li>Unconscious and breathing: recovery position</li>
+    <li>Respiratory distress, chest pain: sitting up</li>
+    <li>Spinal injury: supine, immobilised</li>
+    <li>Shock: supine with legs elevated</li>
+  </ul>
+</p>
+<p>Reassure the patient and keep them calm.</p>
+</div>
+
+<div class="quiz-container">
+  <h2 id="first-aid-quiz">First Aid Quiz</h2>
+
+<div class="question">
+    <p>1. What is the first step of the 4 Point Plan?</p>
+    <label><input type="radio" name="q1" value="1">Primary survey (DRSABCD)</label><br>
+    <label><input type="radio" name="q1" value="0">Vital sign survey</label><br>
+    <label><input type="radio" name="q1" value="0">Secondary survey</label><br>
+    <label><input type="radio" name="q1" value="0">Patient handover</label><br>
+</div>
+
+<div class="question">
+    <p>2. What does the “R” in DRSABCD stand for?</p>
+    <label><input type="radio" name="q2" value="0">Reassure</label><br>
+    <label><input type="radio" name="q2" value="1">Response</label><br>
+    <label><input type="radio" name="q2" value="0">Recovery</label><br>
+    <label><input type="radio" name="q2" value="0">Respiration</label><br>
+</div>
+
+<div class="question">
+    <p>3. What does AVPU stand for?</p>
+    <label><input type="radio" name="q3" value="1">Alert, Verbal, Pain responsive, Unresponsive</label><br>
+    <label><input type="radio" name="q3" value="0">Airway, Ventilation, Pulse, Unresponsive</label><br>
+    <label><input type="radio" name="q3" value="0">Alert, Voice, Pulse, Unconscious</label><br>
+    <label><input type="radio" name="q3" value="0">Assess, Verify, Protect, Understand</label><br>
+</div>
+
+<div class="question">
+    <p>4. How many breaths should you check for during breathing assessment?</p>
+    <label><input type="radio" name="q4" value="0">1 breath in 5 seconds</label><br>
+    <label><input type="radio" name="q4" value="1">2 breaths in 10 seconds</label><br>
+    <label><input type="radio" name="q4" value="0">5 breaths in 30 seconds</label><br>
+    <label><input type="radio" name="q4" value="0">10 breaths in 1 minute</label><br>
+</div>
+
+<div class="question">
+    <p>5. What is the correct CPR ratio?</p>
+    <label><input type="radio" name="q5" value="0">15 compressions : 2 breaths</label><br>
+    <label><input type="radio" name="q5" value="1">30 compressions : 2 breaths</label><br>
+    <label><input type="radio" name="q5" value="0">20 compressions : 5 breaths</label><br>
+    <label><input type="radio" name="q5" value="0">50 compressions : 2 breaths</label><br>
+</div>
+
+<div class="question">
+    <p>6. What is the normal adult pulse range?</p>
+    <label><input type="radio" name="q6" value="0">40-60 bpm</label><br>
+    <label><input type="radio" name="q6" value="1">60-100 bpm</label><br>
+    <label><input type="radio" name="q6" value="0">100-140 bpm</label><br>
+    <label><input type="radio" name="q6" value="0">120-160 bpm</label><br>
+</div>
+
+<div class="question">
+    <p>7. What is the normal oxygen saturation range?</p>
+    <label><input type="radio" name="q7" value="0">70-80%</label><br>
+    <label><input type="radio" name="q7" value="0">80-90%</label><br>
+    <label><input type="radio" name="q7" value="1">94-100%</label><br>
+    <label><input type="radio" name="q7" value="0">100-110%</label><br>
+</div>
+
+<div class="question">
+    <p>8. What does PEARL stand for?</p>
+    <label><input type="radio" name="q8" value="0">Pulse Equal And Respiratory Level</label><br>
+    <label><input type="radio" name="q8" value="1">Pupils Equal And Reactive to Light</label><br>
+    <label><input type="radio" name="q8" value="0">Patient Examination And Response Level</label><br>
+    <label><input type="radio" name="q8" value="0">Pressure Equal And Reflexive Limbs</label><br>
+</div>
+
+<div class="question">
+    <p>9. What does palpation involve?</p>
+    <label><input type="radio" name="q9" value="0">Listening to breath sounds</label><br>
+    <label><input type="radio" name="q9" value="1">Feeling for tenderness or swelling</label><br>
+    <label><input type="radio" name="q9" value="0">Looking for visible injuries</label><br>
+    <label><input type="radio" name="q9" value="0">Checking blood pressure</label><br>
+</div>
+
+<div class="question">
+    <p>10. What does the “Q” in OPQRST stand for?</p>
+    <label><input type="radio" name="q10" value="0">Quickness</label><br>
+    <label><input type="radio" name="q10" value="1">Quality</label><br>
+    <label><input type="radio" name="q10" value="0">Quantity</label><br>
+    <label><input type="radio" name="q10" value="0">Questioning</label><br>
+</div>
+
+<div class="question">
+    <p>11. What does the “A” in SAMPLE stand for?</p>
+    <label><input type="radio" name="q11" value="1">Allergies</label><br>
+    <label><input type="radio" name="q11" value="0">Assessment</label><br>
+    <label><input type="radio" name="q11" value="0">Airway</label><br>
+    <label><input type="radio" name="q11" value="0">Alertness</label><br>
+</div>
+
+<div class="question">
+    <p>12. What position should an unconscious but breathing patient be placed in?</p>
+    <label><input type="radio" name="q12" value="0">Sitting up</label><br>
+    <label><input type="radio" name="q12" value="1">Recovery position</label><br>
+    <label><input type="radio" name="q12" value="0">Standing</label><br>
+    <label><input type="radio" name="q12" value="0">Supine with legs elevated</label><br>
+</div>
+
+<div class="question">
+    <p>13. What position is recommended for a patient in shock?</p>
+    <label><input type="radio" name="q13" value="0">Sitting upright</label><br>
+    <label><input type="radio" name="q13" value="0">Recovery position</label><br>
+    <label><input type="radio" name="q13" value="1">Supine with legs elevated</label><br>
+    <label><input type="radio" name="q13" value="0">Prone position</label><br>
+</div>
+
+<div class="question">
+    <p>14. What oxygen flow rate is typically provided if oxygen is indicated?</p>
+    <label><input type="radio" name="q14" value="0">2 L/min</label><br>
+    <label><input type="radio" name="q14" value="0">5 L/min</label><br>
+    <label><input type="radio" name="q14" value="1">15 L/min</label><br>
+    <label><input type="radio" name="q14" value="0">25 L/min</label><br>
+</div>
+
+<div class="question">
+    <p>15. What should you minimise if a spinal injury is suspected?</p>
+    <label><input type="radio" name="q15" value="0">Arm movement</label><br>
+    <label><input type="radio" name="q15" value="1">Neck movement</label><br>
+    <label><input type="radio" name="q15" value="0">Leg movement</label><br>
+    <label><input type="radio" name="q15" value="0">Eye movement</label><br>
+</div>
+
+  <button onclick="checkAnswers()">Submit</button>
+
+  <p id="result"></p>
+</div>
+
+<footer>
+    <p>Disclaimer: This website is for informational purposes only and is not affiliated with any registered training organization (RTO)</p>
+</footer>
+</body>
+</html>

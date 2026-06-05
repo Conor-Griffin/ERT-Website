@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./topic.css">
+    <style>
+		 table, th, td {
+    border: 1px solid black;
+  }
+    </style>
+    <script src="script.js"defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+        <header>
+             <div id=menuButton class="menu-icon" onclick="toggleMenu()">☰</div>
+         <nav id="menu" class="hidden">
+        <a href="../index.html">Home</a>
+
+    <div class="menu-group">
+        <div class="menu-title-row">
+            <a href="./FirstAid.html" class="menu-main-link">First Aid</a>
+            <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+        </div>
+
+        <div class="submenu">
+            <a href="./FirstAid.html#primary-survey">Primary Survey</a>
+            <a href="./FirstAid.html#vital-signs-survey">Vital Signs Survey</a>
+            <a href="./FirstAid.html#secondary-survey">Secondary Survey</a>
+            <a href="./FirstAid.html#oxygen-position-reassurance">Oxygen, Position, Reassurance</a>
+            <a href="./FirstAid.html#first-aid-quiz">First Aid Quiz</a>
+        </div>
+    </div>
+
+    <div class="menu-group">
+       <div class="menu-title-row">
+           <a href="./FF.html" class="menu-main-link">Firefighting</a>
+           <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+       </div>
+       <div class="submenu">
+           <a href="./FF.html#fire-tetrahedron">Fire Tetrahedron</a>
+           <a href="./FF.html#fire-spread">Fire Spread</a>
+           <a href="./FF.html#classes-of-fire">Classes of Fire</a>
+           <a href="./FF.html#fire-terminology">Fire Terminology</a>
+           <a href="./FF.html#methods-of-extinguishment">Methods of Extinguishment</a>
+           <a href="./FF.html#fire-extinguisher-types">Fire Extinguisher Types</a>
+           <a href="./FF.html#firefighting-strategies">Firefighting Strategies and RECEO-VES</a>
+           <a href="./FF.html#pump-operations">Pump Operations</a>
+           <a href="./FF.html#firefighting-quiz">Firefighting Quiz</a>
+       </div>
+    </div>
+
+        <div class="menu-group">
+       <div class="menu-title-row">
+           <a href="./VerticalRescue.html" class="menu-main-link">Vertical Rescue</a>
+           <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+       </div>
+       <div class="submenu">
+           <a href="./VerticalRescue.html#response-preparation">Response preparation</a>
+           <a href="./VerticalRescue.html#hardware-and-software">Hardware and Software</a>
+           <a href="./VerticalRescue.html#scene-assessment">Scene assessment</a>
+           <a href="./VerticalRescue.html#establish-a-rescue-system">Establish a rescue system and ARCHER checks</a>
+           <a href="./VerticalRescue.html#perform-rescue">Perform rescue</a>
+           <a href="./VerticalRescue.html#conclude-rescue-operations">Conclude Rescue Operations</a>
+           <a href="./VerticalRescue.html#vertical-rescue-quiz">Vertical Rescue Quiz</a>
+       </div>
+    </div>
+
+        <div class="menu-group">
+       <div class="menu-title-row">
+           <a href="./RoadCrashRescue.html" class="menu-main-link">Road Crash Rescue</a>
+           <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+       </div>
+       <div class="submenu">
+           <a href="./RoadCrashRescue.html#preparation">Preparation</a>
+           <a href="./RoadCrashRescue.html#response">Response</a>
+           <a href="./RoadCrashRescue.html#incident-management">Incident management</a>
+           <a href="./RoadCrashRescue.html#gain-access">Gain access</a>
+           <a href="./RoadCrashRescue.html#emergency-care">Emergency care</a>
+           <a href="./RoadCrashRescue.html#disentanglement">Disentanglement</a>
+           <a href="./RoadCrashRescue.html#removal-and-transfer">Removal and transfer</a>
+           <a href="./RoadCrashRescue.html#termination">Termination</a>
+           <a href="./RoadCrashRescue.html#road-crash-rescue-quiz">Road Crash Rescue Quiz</a>
+       </div>
+    </div>
+
+            <div class="menu-group">
+       <div class="menu-title-row">
+           <a href="./ConfinedSpaceRescue.html" class="menu-main-link">Confined Space Rescue</a>
+           <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+       </div>
+       <div class="submenu">
+           <a href="./ConfinedSpaceRescue.html#what-is-a-confined-space">What is a confined space?</a>
+           <a href="./ConfinedSpaceRescue.html#confined-space-atmosphere">Dangers of confined space atmosphere</a>
+           <a href="./ConfinedSpaceRescue.html#gas-table">Noxious gas table</a>
+           <a href="./ConfinedSpaceRescue.html#testing-and-making-the-atmosphere-safe">Testing and making the atmosphere safe</a>
+           <a href="./ConfinedSpaceRescue.html#rescue-systems">Rescue systems</a>
+           <a href="./ConfinedSpaceRescue.html#confined-space-rescue-quiz">Confined Space Rescue Quiz</a>
+       </div>
+    </div>
+
+              <div class="menu-group">
+       <div class="menu-title-row">
+           <a href="./HAZMAT.html" class="menu-main-link">HAZMAT</a>
+           <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+       </div>
+       <div class="submenu">
+           <a href="./HAZMAT.html#initial-response">Initial response</a>
+           <a href="./HAZMAT.html#EIP-and-Hazchem-code">EIP and HAZCHEM code</a>
+           <a href="./HAZMAT.html#first-strike-action">First strike action</a>
+           <a href="./HAZMAT.html#decontamination">Decontamination</a>
+           <a href="./HAZMAT.html#hazard-classes">Hazard classes</a>
+           <a href="./HAZMAT.html#hazmat-quiz">HAZMAT Quiz</a>
+       </div>
+    </div>
+
+                  <div class="menu-group">
+       <div class="menu-title-row">
+           <a href="./BA.html" class="menu-main-link">Breathing Apparatus</a>
+           <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+       </div>
+       <div class="submenu">
+           <a href="./BA.html#components-of-scba">Components of SCBA</a>
+           <a href="./BA.html#scba-pressure-checks">SCBA pressure checks</a>
+           <a href="./BA.html#ECO-duties">ECO duties</a>
+           <a href="./BA.html#when-is-ba-required">When is BA required? (HOTS)</a>
+           <a href="./BA.html#rules-of-ba">Rules of BA (METOPDOG)</a>
+           <a href="./BA.html#ba-quiz">Breathing Apparatus Quiz</a>
+       </div>
+    </div>
+    </nav>
+
+      <h1>MMO</h1>
+
+      <div class="SearchBar">
+     <i class="fa-solid fa-magnifying-glass search-icon" onclick="toggleSearch()"></i>
+    <input type="text" id="searchInput" placeholder="Search..."onkeyup="searchPage()" class="hidden-search">
+  </div>
+        </header>
+	<div class="container">
+
+<p>
+<h2>Hazards and chemicals at MMO</h2>
+
+<table>
+<tr>
+	<th>Gas</th>
+<th>Toxicity, danger</th>
+	<th>Smell</th>
+	<th>Density</th>
+	<th>Source</th>
+</tr>
+<tr>
+	<td>H2S</td>
+	<td>
+	<ul>
+		<li> Very high, can cause respiratory paralysis</li>
+		<li> STEL=15ppm, IDLH=100ppm, lethal >300ppm. Personal alarm goes off at 10ppm (TWA)</li>
+		<li> LEL=4.3%, UEL=45%</li>
+	</ul>
+	</td>
+<td>
+	<ul>
+		<li> Can start to smell it at very low ppm (0.0005-0.3ppm)</li>
+		<li> Rotten eggs, but olfactory paralysis occurs at 100-150ppm so you can no longer smell it </li>
+	</ul>
+	</td>
+
+
+
+
+<td>
+	<ul>
+		<li> 1.19 – slightly heavier than air</li>
+		<li> can accumulate in low areas </li>
+	</ul>
+	</td>
+
+<td>
+	<ul>
+		<li> 3400 – pre-reduction</li>
+		<li> 3500 – sulphide prep</li>
+<li> 3600 – sulphide leaching</li>
+		<li> 3300 (from NBL line if insufficient H202)</li>
+	</ul>
+	</td>
+</tr>
+<tr>
+	<td>SO2</td>
+	<td>
+	<ul>
+		<li> Moderate, strong irritant of eyes, nose, throat, lungs</li>
+		<li> TWA=2PPM, STEL=5ppm, IDLH=100ppm</li>
+		<li> Non-flammable </li>
+	</ul>
+	</td>
+<td>
+	<ul>
+		<li> Sharp, choking, burnt-match / acidic </li>
+	</ul>
+	</td>
+
+<td>
+	<ul>
+		<li> 2.26 – heavier than air </li>
+		<li> collects in pits, low lying areas </li>
+	</ul>
+	</td>
+
+<td>
+	<ul>
+		<li> 4100 - Acid plant stack</li>
+		<li> 5700 – vent flare</li>
+<li> Sulfur pit fires </li>
+	</ul>
+	</td>
+</tr>
+
+<tr>
+	<td>NH3</td>
+	<td>
+	<ul>
+		<li> Moderate, strong irritant of eyes, nose, throat, lungs</li>
+		<li> TWA=25ppm, STEL=35ppm, IDLH=300ppm</li>
+		<li> LEL=15%, UEL=28%</li>
+	</ul>
+	</td>
+<td>
+	<ul>
+		<li> Pungent, sharp, irritating </li>
+<li> detectable at 5–20 ppm </li>
+	</ul>
+	</td>
+
+<td>
+	<ul>
+		<li> 0.59 – lighter than air, disperses upwards </li>
+		<li> can accumulate under roofs, enclosed spaces if airflow is poor </li>
+	</ul>
+	</td>
+
+<td>
+	<ul>
+		<li> 3700 – Nickel reduction</li>
+		<li> 5900 – AMSUL plant</li>
+<li> 3600 – sulphide leaching</li>
+<li> 5200 – anhydrous ammonia storage</li>
+<li> 3900 – pH control</li>
+<li> Released from high pH solutions rather than flares </li>
+	</ul>
+	</td>
+</tr>
+</table>
+
+<table>
+<tr>
+    <th>Chemical</th>
+<th>Plant locations/use</th>
+    <th>Hazards</th>
+    <th>Response</th>
+</tr>
+<tr>
+    <td>H2SO4</td>
+    <td><ul>
+        <li>4100??? – Acid plant</li>
+        <li>3200 – 90% H2S04 used to leach Ni at 255deg.C and 45bar pressure</li>
+        <li>3900 – SX pH control</li>
+        <li>34TK09 and CCDs </li>
+    </ul></td>
+<td><ul>
+        <li> Strong acid, potentially acidic demister flushes</li>
+        <li> Inhalation, ingestion or contact may cause severe injury, burns, death</li>
+        <li>Reacts strongly with water, exothermic.</li>
+    </ul></td>
+
+<td><ul>
+        <li> Neutralise spills with calcrete, DAP and safety showers</li>
+        <li>50m exclusion zone</li>
+        <li> DO NOT use water unless there is fire. DCP or CO2 should be used for small fires</li>
+        <li> Wear chemical protective clothing, SCBA</li>
+    </ul></td>
+</tr>
+<br /><br />
+
+
+<tr>
+    <td>H2O2</td>
+    <td><ul>
+        <li> Added to H2S in 35TK17 to make NBL</li>
+    </ul></td>
+<td><ul>
+        <li>Strong oxidiser, may ignite combustibles (fuels/organics</li>
+        <li>EXPLOSIVE risk with NH4NO3</li>
+        <li>Inhalation, ingestion, contact with vapors/substance may cause severe injury, burns, death</li>
+    </ul></td>
+
+<td><ul>
+        <li> Fire – fight with water ONLY</li>
+        <li> Wear chemical protective clothing, SCBA</li>
+    </ul></td>
+</tr>
+<tr>
+    <td>Anhydrous Ammonia</td>
+    <td><ul>
+        <li>5200 Ammonia bullets</li>
+    </ul></td>
+<td><ul>
+        <li>Vapors are extremely irritating and corrosive, contact may cause burns/frostbite, heavier than air, spread along ground</li>
+        <li>Reacts violently with water</li>
+    </ul></td>
+
+<td><ul>
+        <li>100m exclusion zone. If risk of fire, level 2s, SCBA required</li>
+        <li> Wear chemical protective clothing, SCBA when no risk of fire</li>
+    </ul></td>
+</tr>
+
+<tr>
+    <td>Organic – shellsol/cyanex272</td>
+    <td><ul>
+        <li>3900 – Solvent extraction</li>
+    </ul></td>
+<td><ul>
+        <li>Combustible fuel</li>
+    </ul></td>
+
+<td><ul>
+        <li> Wear chemical protective clothing, SCBA, level 2s if fire</li>
+    </ul></td>
+</tr>
+
+<tr>
+    <td>Sulfur pit</td>
+    <td><ul>
+        <li>Sulfur Stockpile – used for generating H2SO4 and H2S</li>
+    </ul></td>
+<td><ul>
+        <li>Flammable, combustible fuel. May be ignited by friction (loader bucket contact), heat, sparks or flames</li>
+        <li>Fire may produce toxic gas – SO2 and SO3 (SO3 reacts instantly in air to form H2SO4 mist)</li>
+    </ul></td>
+
+<td><ul>
+        <li>25m exclusion zone</li>
+        <li>Full face worn or SCBA</li>
+    </ul></td>
+</tr>
+
+
+<tr>
+  <td>Diesel</td>
+    <td><ul>
+        <li>Vehicles, diesel trucks and pumps</li>
+    </ul></td>
+<td><ul>
+        <li>Combustible fuel</li>
+    </ul></td>
+
+<td><ul>
+        <li>500m exclusion zone</li>
+        <li>Ideally fight fire with foam</li>
+    </ul></td>
+</tr>
+
+<tr>
+  <td>Ammonium Nitrate</td>
+    <td><ul>
+        <li>Drill and blast explosive, DG. Used in an emulsion with Fuel oil for dry blasting</li>
+    </ul></td>
+<td><ul>
+        <li>EXPLOSIVE RISK, oxidising, combustible fuel</li>
+    </ul></td>
+
+<td><ul>
+        <li>50m exclusion zone</li>
+        <li>Fight fire from distance, use unmanned monitors if practical</li>
+        <li> Eliminate ALL ignition sources</li>
+    </ul></td>
+</tr>
+</table>
+
+</div>
+<footer>
+    <p>Written by Conor Griffin</p>
+</footer>
+
+</body>
+</html>

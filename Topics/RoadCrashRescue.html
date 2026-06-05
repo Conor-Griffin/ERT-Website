@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./topic.css">
+    <style>
+
+    </style>
+    <script src="script.js"defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+        <header>
+             <div id=menuButton class="menu-icon" onclick="toggleMenu()">☰</div>
+         <nav id="menu" class="hidden">
+        <a href="../index.html">Home</a>
+
+    <div class="menu-group">
+        <div class="menu-title-row">
+            <a href="./FirstAid.html" class="menu-main-link">First Aid</a>
+            <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+        </div>
+
+        <div class="submenu">
+            <a href="./FirstAid.html#primary-survey">Primary Survey</a>
+            <a href="./FirstAid.html#vital-signs-survey">Vital Signs Survey</a>
+            <a href="./FirstAid.html#secondary-survey">Secondary Survey</a>
+            <a href="./FirstAid.html#oxygen-position-reassurance">Oxygen, Position, Reassurance</a>
+            <a href="./FirstAid.html#first-aid-quiz">First Aid Quiz</a>
+        </div>
+    </div>
+
+    <div class="menu-group">
+       <div class="menu-title-row">
+           <a href="./FF.html" class="menu-main-link">Firefighting</a>
+           <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+       </div>
+       <div class="submenu">
+           <a href="./FF.html#fire-tetrahedron">Fire Tetrahedron</a>
+           <a href="./FF.html#fire-spread">Fire Spread</a>
+           <a href="./FF.html#classes-of-fire">Classes of Fire</a>
+           <a href="./FF.html#fire-terminology">Fire Terminology</a>
+           <a href="./FF.html#methods-of-extinguishment">Methods of Extinguishment</a>
+           <a href="./FF.html#fire-extinguisher-types">Fire Extinguisher Types</a>
+           <a href="./FF.html#firefighting-strategies">Firefighting Strategies and RECEO-VES</a>
+           <a href="./FF.html#pump-operations">Pump Operations</a>
+           <a href="./FF.html#firefighting-quiz">Firefighting Quiz</a>
+       </div>
+    </div>
+
+        <div class="menu-group">
+       <div class="menu-title-row">
+           <a href="./VerticalRescue.html" class="menu-main-link">Vertical Rescue</a>
+           <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+       </div>
+       <div class="submenu">
+           <a href="./VerticalRescue.html#response-preparation">Response preparation</a>
+           <a href="./VerticalRescue.html#hardware-and-software">Hardware and Software</a>
+           <a href="./VerticalRescue.html#scene-assessment">Scene assessment</a>
+           <a href="./VerticalRescue.html#establish-a-rescue-system">Establish a rescue system and ARCHER checks</a>
+           <a href="./VerticalRescue.html#perform-rescue">Perform rescue</a>
+           <a href="./VerticalRescue.html#conclude-rescue-operations">Conclude Rescue Operations</a>
+           <a href="./VerticalRescue.html#vertical-rescue-quiz">Vertical Rescue Quiz</a>
+       </div>
+    </div>
+
+        <div class="menu-group">
+       <div class="menu-title-row">
+           <a href="./RoadCrashRescue.html" class="menu-main-link">Road Crash Rescue</a>
+           <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+       </div>
+       <div class="submenu">
+           <a href="./RoadCrashRescue.html#preparation">Preparation</a>
+           <a href="./RoadCrashRescue.html#response">Response</a>
+           <a href="./RoadCrashRescue.html#incident-management">Incident management</a>
+           <a href="./RoadCrashRescue.html#gain-access">Gain access</a>
+           <a href="./RoadCrashRescue.html#emergency-care">Emergency care</a>
+           <a href="./RoadCrashRescue.html#disentanglement">Disentanglement</a>
+           <a href="./RoadCrashRescue.html#removal-and-transfer">Removal and transfer</a>
+           <a href="./RoadCrashRescue.html#termination">Termination</a>
+           <a href="./RoadCrashRescue.html#road-crash-rescue-quiz">Road Crash Rescue Quiz</a>
+       </div>
+    </div>
+
+            <div class="menu-group">
+       <div class="menu-title-row">
+           <a href="./ConfinedSpaceRescue.html" class="menu-main-link">Confined Space Rescue</a>
+           <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+       </div>
+       <div class="submenu">
+           <a href="./ConfinedSpaceRescue.html#what-is-a-confined-space">What is a confined space?</a>
+           <a href="./ConfinedSpaceRescue.html#confined-space-atmosphere">Dangers of confined space atmosphere</a>
+           <a href="./ConfinedSpaceRescue.html#gas-table">Noxious gas table</a>
+           <a href="./ConfinedSpaceRescue.html#testing-and-making-the-atmosphere-safe">Testing and making the atmosphere safe</a>
+           <a href="./ConfinedSpaceRescue.html#rescue-systems">Rescue systems</a>
+           <a href="./ConfinedSpaceRescue.html#confined-space-rescue-quiz">Confined Space Rescue Quiz</a>
+       </div>
+    </div>
+
+              <div class="menu-group">
+       <div class="menu-title-row">
+           <a href="./HAZMAT.html" class="menu-main-link">HAZMAT</a>
+           <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+       </div>
+       <div class="submenu">
+           <a href="./HAZMAT.html#initial-response">Initial response</a>
+           <a href="./HAZMAT.html#EIP-and-Hazchem-code">EIP and HAZCHEM code</a>
+           <a href="./HAZMAT.html#first-strike-action">First strike action</a>
+           <a href="./HAZMAT.html#decontamination">Decontamination</a>
+           <a href="./HAZMAT.html#hazard-classes">Hazard classes</a>
+           <a href="./HAZMAT.html#hazmat-quiz">HAZMAT Quiz</a>
+       </div>
+    </div>
+
+                  <div class="menu-group">
+       <div class="menu-title-row">
+           <a href="./BA.html" class="menu-main-link">Breathing Apparatus</a>
+           <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+       </div>
+       <div class="submenu">
+           <a href="./BA.html#components-of-scba">Components of SCBA</a>
+           <a href="./BA.html#scba-pressure-checks">SCBA pressure checks</a>
+           <a href="./BA.html#ECO-duties">ECO duties</a>
+           <a href="./BA.html#when-is-ba-required">When is BA required? (HOTS)</a>
+           <a href="./BA.html#rules-of-ba">Rules of BA (METOPDOG)</a>
+           <a href="./BA.html#ba-quiz">Breathing Apparatus Quiz</a>
+       </div>
+    </div>
+    </nav>
+
+      <h1>Road Crash Rescue</h1>
+
+      <div class="SearchBar">
+     <i class="fa-solid fa-magnifying-glass search-icon" onclick="toggleSearch()"></i>
+    <input type="text" id="searchInput" placeholder="Search..."onkeyup="searchPage()" class="hidden-search">
+  </div>
+        </header>
+
+    <div class="container">
+<p>
+    <h2>8 stages of Road crash rescue:</h2>
+    <ol>
+        <li>P - Preparation</li>
+        <li>R - Response</li>
+        <li>I - Incident management</li>
+        <li>G - Gain access</li>
+        <li>E - Emergency care</li>
+        <li>D - Disentanglement</li>
+        <li>R - Removal and transfer</li>
+        <li>T - Termination</li>
+    <a href="https://quizlet.com/au/703567213/8-stages-of-rcr-road-crash-rescue-flash-cards/">RCR Quizlet</a>
+    </ol>
+</p>
+
+
+<h2>8 stages of RCR operation (PRIGEDRT)</h2>
+
+<p><h3 id="preparation">1. Preparation - Regular training, equipment maintenance, and familiarization with Standard Operating Procedures (SOPs).</h3></p>
+<p>
+    <img src="../assets/images/fendoff.jpg" alt="fendoff" width="400" class="float-img-right">
+    <h3 id="response">2. Response - Safe travel to the scene, assessing the approach, effective positioning of appliance</h3>
+    <ul>
+        <li>Check ANCAP rescue app for specific vehicle info such as locations of battery, airbags, gas struts, pre-tensioners</li>
+        <li>Fend off position – protects incident site and rescue crews, if at night, appliance should also be parked to maximise lighting on scene</li>
+    </ul>
+</p>
+<p><h3 id="incident-management">3. Incident management – Scene assessment (inner and outer circles), hazard control, and establishing vehicle rescue zones, preserving scene</h3>
+    <ul>
+        <li>Rescue scene reconnaissance, check weather, equipment required</li>
+        <li>Inner circle: search the vehicle and area at a distance of up to 5m, identify number of casualties, type of injuries and entrapment, access, operational hazards</li>
+        <li>Action circle ~3-5m from incident, tool staging area should be on edge of action circle. There should also be a dedicated parts dump area</li>
+        <li>Outer circle: look up to 30m away for potential further casualties</li>
+        <li>Hazards could include irrespirable atmospheres, bodily fluids, difficult terrain, exposed electrical conductors, HAZMAT, fuel-fire, airbags, sharp edges, damaged power lines etc</li>
+        <img src="../assets/images/battery.webp" alt="battery" width="400" class="float-img-right">
+        <li>Battery is an ignition source, should be disconnected to prevent fire, unwanted airbag activation. Vehicles with centralised locking should have doors/boot unlocked and electric windows and seats should be wound down and adjusted PRIOR to isolation if possible. Remove the negative (black) terminal by loosening nut with wrench, pull the clamp off, secure cable to prevent accidental reconnection then remove pos terminal. (current flows from positive to negative, negative terminal is the return terminal of car’s chassis, removing positive (red) could cause short circuit if tool contacts metal part of car). If battery cannot be disconnected due to nature of crash, keys must be removed from ignition, but there will still be energy stored for a ~15 minutes.</li>
+        <li>Charged Fire hose or extinguisher should be placed close to the engine bay ASAP.</li>
+        <li>High voltage cables are coloured bright orange, assume live. SRS (airbag) wiring is yellow or orange, don’t cut</li>
+        <li>Seat belt pretensioners contain a pyrotechnic charge/spring that could pose a risk if cut</li>
+    </ul>
+</p>
+<p><h3 id="gain-access">4. Gain access - Executing rapid and safe access to casualties (e.g., through doors or windows) and stabilizing the vehicle.</h3>
+    <ul>
+        <li>Stabilise via chains, winch, chocking, jacking, ratchet straps, ropes, webbing</li>
+        <li>Stabilise vehicles still on 4 wheels by chocking, use hammer to wedge blocks in, but be mindful not to shake the car too much as it could worsen condition of casualty</li>
+        <li>For rollovers, cutting roof sheet metal may be the easiest way of gaining access/removing casualty</li>
+        <li>First aid measures such as lifting and holding the chin of an unconscious casualty may allow them to breath again</li>
+        <li>Comfort casualty if conscious, walk them through what is happening</li>
+    </ul>
+</p>
+<p><h3 id="emergency-care">5. Emergency care - Administering first aid using the DRSABCD method</h3>
+<ul>
+    <li>Use DRSABCD, may often be unconscious and slumped over - tilt head and open airway</li>
+    <li>Assess nature/cause of injuries, there may be blood on steering wheel or ‘spider web’ crack pattern on glass</li>
+    <li>Front collision may cause pelvis, hip, femur, sternum fractures</li>
+    <li>Side impact elbow, humerus, clavicle, fracture, shoulder dislocation, head injuries, cervical spine injuries</li>
+    <li>Possible internal bleeding</li>
+    <li>Rollover – cervical and thoracic spinal injuries, head injuries</li>
+    <li>Rear impact – neck sprain/whiplash, cervical spinal injury</li>
+    <li>All may cause broken ribs/ flail chest</li>
+    <li>Possible complications such as ruptured lung, haemothorax, laceration of the great vessels, pressure on the heart (pericardial tamponade)</li>
+</ul>
+</p>
+<p><h3 id="disentanglement">6. Disentanglement - The physical process of freeing the trapped person using techniques like disassembly, displacement, distortion, or severance of the vehicle</h3>
+    <ul>
+    <li>Prior to cutting/spreading, do a ‘peek and peel’ – use flathead screwdriver to check for airbags, airbag inflators (metal tubes), seat belt pre tensioners, gas struts to identify where not to cut. Gas struts of boot may be removed with flathead screwdriver.</li>
+    <li>Tools: Hydraulic pump, cutter, spreader, ram, hooligan tool, reciprocating saw, drills (undo bolts for disassembly)</li>
+    <li>Door opening:</li>
+    <ol>
+        <li>Attempt to open doors normally prior to using tools</li>
+        <li>Use spreaders to crimp door or spread door/roof to open an entry point for spreaders near the door lock, can also peel outer sheet metal back with hooligan tool to expose entry point for spreaders</li>
+    </ol>
+        <br><iframe width="560" height="315" src="https://www.youtube.com/embed/z59cz0wPsiU?si=nEe7065XXxoRNUXV" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <br><br><li>Roof fold: increases room</li>
+    <ol>
+        <li>Remove windscreen</li>
+        <li>Cut through A pillars, and other pillars as required whilst supporting roof</li>
+        <li>Cutting each side of roof at the fold point</li>
+        <li>Placing crowbar/rod across fold point</li>
+        <li>Folding roof back and securing in place</li>
+    </ol>
+    <li>Roof removal: Similar to roof fold but cut all pillars and cut seat belts from attachment points. Seatbelts should be pulled taught, cut at 45deg angle down</li>
+    <br><iframe width="560" height="315" src="https://www.youtube.com/embed/Y40h66mH75o?si=pyLF6zdPuGGCpcXR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <br><br><li>Dash roll: for trapped front seat occupant</li>
+    <ol>
+        <li>Remove the windscreen</li>
+        <li>Cut both A pillars, cut at base A of pillars/corner</li>
+        <li>If neccessary make relief cutthrough side of bonnet (behind shock tower - i.e. cut behind and above the front tyre) </li>
+        <li>Cut A pillar at the top (separate it from roof)</li>
+        <li>Placing ram from base of B pillar to top hinge of A pillar</li>
+        <li>Extending ram, and chocking the gap so it doesn’t fall back once ram is removed/slips</li>
+    </ol>
+    <br><iframe width="560" height="315" src="https://www.youtube.com/embed/95V8Bsl9Bw0?si=wyecD9X0xwRwhd2H" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    
+    </ul>
+</p>
+<p><h3 id="removal-and-transfer">7. Removal and transfer – removing casualty from vehicle and transferring to ambulance</h3>
+    <ul>
+    <li>Remove them safely, prevent further injury</li>
+    <li>Can use stretchers, spine boards or KED (Kendrick extrication device)</li>
+    <li>KED is used to immobilize a seated patient’s neck, head and torso, preventing possible further spinal injury</li>
+    <br><iframe width="560" height="315" src="https://www.youtube.com/embed/8EJRF7dS4Es?si=ciqL3teHud03kT-9" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </ul>
+</p>
+<p><h3 id="termination">8. Termination - Concluding the operation, including final checks, scene cleanup, equipment recovery, and operational debriefing</h3>
+    <ul>
+        <li>Preserve incident for police – don’t disturb fatalities, take photos prior to moving things</li>
+        <li>Equipment recovery – checking condition, functionality, discarding/retiring equipment, maintenance</li>
+        <li>Decontamination</li>
+        <li>Debriefing, documentation (contemporaneous notes)</li>
+    </ul></p>
+
+
+<p>
+<h2>Glass management</h2>
+<ul>
+    <li>Windows should be wound down prior to battery isolation possible to capture glass within door</li>
+    <li>Plastic shields should be used to cover patient prior to smashing glass on near side, and also between patient and extrication tools</li>
+    <li>Magnetic blue ‘jaws of life’ mats can be used as interior shielding or to cover sharp edges prior to casualty removal</li>
+    <li>P2 masks should be worn (by casualty too if possible) when cutting front windscreen glass due to potential irritation from glass dust</li>
+    <li>Side and rear windows use toughened/tempered glass which shatters with a light blow from a small object. Whereas front windscreen is laminated glass (which is 2 layers of glass bonded to a tough plastic interlayer film) will require a solid blow to break, and needs to be cut out with glass saw or recip saw.</li>
+</ul>
+</p>
+</div>
+
+<div class="quiz-container">
+    <h2 id="road-crash-rescue-quiz">Road Crash Rescue Quiz</h2>
+<div class="question">
+    <p>1. What does the “P” in PRIGEDRT stand for?</p>
+    <label><input type="radio" name="q1" value="1">Preparation</label><br>
+    <label><input type="radio" name="q1" value="0">Protection</label><br>
+    <label><input type="radio" name="q1" value="0">Positioning</label><br>
+    <label><input type="radio" name="q1" value="0">Prevention</label><br>
+</div>
+
+<div class="question">
+    <p>2. What app can be used to identify vehicle rescue information?</p>
+    <label><input type="radio" name="q2" value="0">Google Maps</label><br>
+    <label><input type="radio" name="q2" value="1">ANCAP Rescue App</label><br>
+    <label><input type="radio" name="q2" value="0">YouTube</label><br>
+    <label><input type="radio" name="q2" value="0">SDS App</label><br>
+</div>
+
+<div class="question">
+    <p>3. What colour are high voltage cables in vehicles?</p>
+    <label><input type="radio" name="q3" value="0">Blue</label><br>
+    <label><input type="radio" name="q3" value="1">Orange</label><br>
+    <label><input type="radio" name="q3" value="0">Black</label><br>
+    <label><input type="radio" name="q3" value="0">Green</label><br>
+</div>
+
+<div class="question">
+    <p>4. Which battery terminal should be removed first?</p>
+    <label><input type="radio" name="q4" value="1">Negative terminal</label><br>
+    <label><input type="radio" name="q4" value="0">Positive terminal</label><br>
+    <label><input type="radio" name="q4" value="0">Both together</label><br>
+    <label><input type="radio" name="q4" value="0">It doesn't matter</label><br>
+</div>
+
+<div class="question">
+    <p>5. What is the purpose of the fend off position?</p>
+    <label><input type="radio" name="q5" value="0">Improve radio signal</label><br>
+    <label><input type="radio" name="q5" value="1">Protect the incident site and crews</label><br>
+    <label><input type="radio" name="q5" value="0">Increase water pressure</label><br>
+    <label><input type="radio" name="q5" value="0">Ventilate the vehicle</label><br>
+</div>
+
+<div class="question">
+    <p>6. What is the approximate distance of the outer circle?</p>
+    <label><input type="radio" name="q6" value="0">5m</label><br>
+    <label><input type="radio" name="q6" value="0">10m</label><br>
+    <label><input type="radio" name="q6" value="1">30m</label><br>
+    <label><input type="radio" name="q6" value="0">50m</label><br>
+</div>
+
+<div class="question">
+    <p>7. What should be done before battery isolation if possible?</p>
+    <label><input type="radio" name="q7" value="0">Cut the roof off</label><br>
+    <label><input type="radio" name="q7" value="1">Unlock doors and wind windows down</label><br>
+    <label><input type="radio" name="q7" value="0">Deploy airbags</label><br>
+    <label><input type="radio" name="q7" value="0">Remove the wheels</label><br>
+</div>
+
+<div class="question">
+    <p>8. What colour is SRS airbag wiring?</p>
+    <label><input type="radio" name="q8" value="0">Black</label><br>
+    <label><input type="radio" name="q8" value="0">Red</label><br>
+    <label><input type="radio" name="q8" value="1">Yellow or orange</label><br>
+    <label><input type="radio" name="q8" value="0">Blue</label><br>
+</div>
+
+<div class="question">
+    <p>9. What should be placed near the engine bay ASAP?</p>
+    <label><input type="radio" name="q9" value="0">Spine board</label><br>
+    <label><input type="radio" name="q9" value="1">Charged fire hose or extinguisher</label><br>
+    <label><input type="radio" name="q9" value="0">Hydraulic ram</label><br>
+    <label><input type="radio" name="q9" value="0">Traffic cones</label><br>
+</div>
+
+<div class="question">
+    <p>10. What injury is common in rear impact collisions?</p>
+    <label><input type="radio" name="q10" value="0">Pelvic fracture</label><br>
+    <label><input type="radio" name="q10" value="1">Whiplash</label><br>
+    <label><input type="radio" name="q10" value="0">Femur fracture</label><br>
+    <label><input type="radio" name="q10" value="0">Flail chest</label><br>
+</div>
+
+<div class="question">
+    <p>11. What does “peek and peel” help identify?</p>
+    <label><input type="radio" name="q11" value="0">Tyre pressure</label><br>
+    <label><input type="radio" name="q11" value="1">Hazards before cutting</label><br>
+    <label><input type="radio" name="q11" value="0">Fuel consumption</label><br>
+    <label><input type="radio" name="q11" value="0">Vehicle ownership</label><br>
+</div>
+
+<div class="question">
+    <p>12. What is the purpose of a dash roll?</p>
+    <label><input type="radio" name="q12" value="0">Ventilate the vehicle</label><br>
+    <label><input type="radio" name="q12" value="1">Free a trapped front seat occupant</label><br>
+    <label><input type="radio" name="q12" value="0">Stabilise the suspension</label><br>
+    <label><input type="radio" name="q12" value="0">Protect rescuers from glass</label><br>
+</div>
+
+<div class="question">
+    <p>13. What is a KED used for?</p>
+    <label><input type="radio" name="q13" value="0">Breaking glass</label><br>
+    <label><input type="radio" name="q13" value="0">Cutting seatbelts</label><br>
+    <label><input type="radio" name="q13" value="1">Immobilising seated casualties</label><br>
+    <label><input type="radio" name="q13" value="0">Lifting vehicles</label><br>
+</div>
+
+<div class="question">
+    <p>14. What type of glass is used for front windscreens?</p>
+    <label><input type="radio" name="q14" value="0">Tempered glass</label><br>
+    <label><input type="radio" name="q14" value="1">Laminated glass</label><br>
+    <label><input type="radio" name="q14" value="0">Acrylic glass</label><br>
+    <label><input type="radio" name="q14" value="0">Tinted safety glass</label><br>
+</div>
+
+<div class="question">
+    <p>15. What should be done before using hydraulic tools on a vehicle?</p>
+    <label><input type="radio" name="q15" value="0">Remove all wheels</label><br>
+    <label><input type="radio" name="q15" value="1">Perform a “peek and peel”</label><br>
+    <label><input type="radio" name="q15" value="0">Drain the fuel tank</label><br>
+    <label><input type="radio" name="q15" value="0">Cut the battery cables</label><br>
+</div>
+        <button onclick="checkAnswers()">Submit</button>
+    <p id="result"></p>
+</div>
+<footer>
+    <p>Disclaimer: This website is for informational purposes only and is not affiliated with any registered training organization (RTO)</p>
+</footer>
+
+
+</body>
+</html>

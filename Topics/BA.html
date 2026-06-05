@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./topic.css">
+    <style>
+        
+    </style>
+    <script src="script.js"defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+        <header>
+             <div id=menuButton class="menu-icon" onclick="toggleMenu()">☰</div>
+         <nav id="menu" class="hidden">
+        <a href="../index.html">Home</a>
+
+    <div class="menu-group">
+        <div class="menu-title-row">
+            <a href="./FirstAid.html" class="menu-main-link">First Aid</a>
+            <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+        </div>
+
+        <div class="submenu">
+            <a href="./FirstAid.html#primary-survey">Primary Survey</a>
+            <a href="./FirstAid.html#vital-signs-survey">Vital Signs Survey</a>
+            <a href="./FirstAid.html#secondary-survey">Secondary Survey</a>
+            <a href="./FirstAid.html#oxygen-position-reassurance">Oxygen, Position, Reassurance</a>
+            <a href="./FirstAid.html#first-aid-quiz">First Aid Quiz</a>
+        </div>
+    </div>
+
+    <div class="menu-group">
+       <div class="menu-title-row">
+           <a href="./FF.html" class="menu-main-link">Firefighting</a>
+           <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+       </div>
+       <div class="submenu">
+           <a href="./FF.html#fire-tetrahedron">Fire Tetrahedron</a>
+           <a href="./FF.html#fire-spread">Fire Spread</a>
+           <a href="./FF.html#classes-of-fire">Classes of Fire</a>
+           <a href="./FF.html#fire-terminology">Fire Terminology</a>
+           <a href="./FF.html#methods-of-extinguishment">Methods of Extinguishment</a>
+           <a href="./FF.html#fire-extinguisher-types">Fire Extinguisher Types</a>
+           <a href="./FF.html#firefighting-strategies">Firefighting Strategies and RECEO-VES</a>
+           <a href="./FF.html#pump-operations">Pump Operations</a>
+           <a href="./FF.html#firefighting-quiz">Firefighting Quiz</a>
+       </div>
+    </div>
+
+        <div class="menu-group">
+       <div class="menu-title-row">
+           <a href="./VerticalRescue.html" class="menu-main-link">Vertical Rescue</a>
+           <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+       </div>
+       <div class="submenu">
+           <a href="./VerticalRescue.html#response-preparation">Response preparation</a>
+           <a href="./VerticalRescue.html#hardware-and-software">Hardware and Software</a>
+           <a href="./VerticalRescue.html#scene-assessment">Scene assessment</a>
+           <a href="./VerticalRescue.html#establish-a-rescue-system">Establish a rescue system and ARCHER checks</a>
+           <a href="./VerticalRescue.html#perform-rescue">Perform rescue</a>
+           <a href="./VerticalRescue.html#conclude-rescue-operations">Conclude Rescue Operations</a>
+           <a href="./VerticalRescue.html#vertical-rescue-quiz">Vertical Rescue Quiz</a>
+       </div>
+    </div>
+
+        <div class="menu-group">
+       <div class="menu-title-row">
+           <a href="./RoadCrashRescue.html" class="menu-main-link">Road Crash Rescue</a>
+           <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+       </div>
+       <div class="submenu">
+           <a href="./RoadCrashRescue.html#preparation">Preparation</a>
+           <a href="./RoadCrashRescue.html#response">Response</a>
+           <a href="./RoadCrashRescue.html#incident-management">Incident management</a>
+           <a href="./RoadCrashRescue.html#gain-access">Gain access</a>
+           <a href="./RoadCrashRescue.html#emergency-care">Emergency care</a>
+           <a href="./RoadCrashRescue.html#disentanglement">Disentanglement</a>
+           <a href="./RoadCrashRescue.html#removal-and-transfer">Removal and transfer</a>
+           <a href="./RoadCrashRescue.html#termination">Termination</a>
+           <a href="./RoadCrashRescue.html#road-crash-rescue-quiz">Road Crash Rescue Quiz</a>
+       </div>
+    </div>
+
+            <div class="menu-group">
+       <div class="menu-title-row">
+           <a href="./ConfinedSpaceRescue.html" class="menu-main-link">Confined Space Rescue</a>
+           <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+       </div>
+       <div class="submenu">
+           <a href="./ConfinedSpaceRescue.html#what-is-a-confined-space">What is a confined space?</a>
+           <a href="./ConfinedSpaceRescue.html#confined-space-atmosphere">Dangers of confined space atmosphere</a>
+           <a href="./ConfinedSpaceRescue.html#gas-table">Noxious gas table</a>
+           <a href="./ConfinedSpaceRescue.html#testing-and-making-the-atmosphere-safe">Testing and making the atmosphere safe</a>
+           <a href="./ConfinedSpaceRescue.html#rescue-systems">Rescue systems</a>
+           <a href="./ConfinedSpaceRescue.html#confined-space-rescue-quiz">Confined Space Rescue Quiz</a>
+       </div>
+    </div>
+
+              <div class="menu-group">
+       <div class="menu-title-row">
+           <a href="./HAZMAT.html" class="menu-main-link">HAZMAT</a>
+           <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+       </div>
+       <div class="submenu">
+           <a href="./HAZMAT.html#initial-response">Initial response</a>
+           <a href="./HAZMAT.html#EIP-and-Hazchem-code">EIP and HAZCHEM code</a>
+           <a href="./HAZMAT.html#first-strike-action">First strike action</a>
+           <a href="./HAZMAT.html#decontamination">Decontamination</a>
+           <a href="./HAZMAT.html#hazard-classes">Hazard classes</a>
+           <a href="./HAZMAT.html#hazmat-quiz">HAZMAT Quiz</a>
+       </div>
+    </div>
+
+                  <div class="menu-group">
+       <div class="menu-title-row">
+           <a href="./BA.html" class="menu-main-link">Breathing Apparatus</a>
+           <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+       </div>
+       <div class="submenu">
+           <a href="./BA.html#components-of-scba">Components of SCBA</a>
+           <a href="./BA.html#scba-pressure-checks">SCBA pressure checks</a>
+           <a href="./BA.html#ECO-duties">ECO duties</a>
+           <a href="./BA.html#when-is-ba-required">When is BA required? (HOTS)</a>
+           <a href="./BA.html#rules-of-ba">Rules of BA (METOPDOG)</a>
+           <a href="./BA.html#ba-quiz">Breathing Apparatus Quiz</a>
+       </div>
+    </div>
+    </nav>
+
+      <h1>Operating Breathing Apparatus</h1>
+
+      <div class="SearchBar">
+     <i class="fa-solid fa-magnifying-glass search-icon" onclick="toggleSearch()"></i>
+    <input type="text" id="searchInput" placeholder="Search..."onkeyup="searchPage()" class="hidden-search">
+  </div>
+        </header>
+
+
+
+
+
+
+
+<div class="container">
+<h2>Self Contained Breathing Apparatus (SCBA)</h2>
+<p><h3 id="components-of-scba">Components of SCBA</h3>
+<img src="../assets/images/SCBA.jpg" alt="SCBA components" height="200"class="float-img-right">
+<ul>
+	<li>Cylinder – 6.8L at 300bar = 2040L. Must be hydrostatically tested every 5 years</li>
+	<li>Valve group assembly (VGA)/pressure reducer – reduces pressure to the LDV to <9bar</li>
+	<li>Pressure gauge – connected to VGA, shows how much air you have left</li>
+	<li>Warning whistle – whistles when cylinder pressure is low (~55bar)</li>
+	<li>Lung demand valve (LDV) – responds to wearer’s breathing allowing required amount of air to be supplied upon inhalation. Purge button on underside is used to purge air from line when cylinder is off, or to give additional air to wearer when cylinder is on. Pressing red button on top resets valve to close.</li>
+	<li>Face mask – has neck strap, and adjustable head harness to tighten to face</li>
+	<li>Back plate and harness – adjustable, straps should be loosened completely for removal and storage, ready for next person</li>
+	<li>Personal distress alarm (PDA) – once tally tag is removed, PDA will alarm after 30 seconds of no movement, and then go into high alarm 30seconds later if still no movement to alert others they are in trouble</li>
+</ul></p>
+<p><h3 id="scba-pressure-checks">SCBA pressure checks</h3>
+<ul>
+	<li>Turn cylinder on, check it has >250bar (>80%)</li>
+	<li>Turn cylinder off for 1 minute, check the pressure loss is less than 10bar, and that you don’t hear leaks, during this minute inspect condition of overall SCBA set</li>
+	<li>Remove the LDV from the face mask and then whilst watching the pressure gauge, gradually purge the lines of air by holding you hand against the LDV, you should hear the warning whistle at ~55bar. Press red button to reset LDV.
+	<li>Turn cylinder back on, don SCBA set, check there is positive pressure by sticking 2 fingers inside side of mask, air should rush out</li>
+	<li>Perform negative pressure check – hold down red LDV button and breathe in and hold breath for a few seconds, should feel it suck to your face to confirm good seal</li>
+</ul></p>
+<p>
+  <img src="../assets/images/ECO-board.png" alt="ECO duties" height="200" class="float-img-right">
+<h3 id="ECO-duties">Entry Control Officer (ECO) duties</h3>
+<ul>
+	<li>Wear high vis ECO vest, radio, have ECO board, perform pre-operational briefing at entry control point</li>
+	<li>Inspect fitted SCBA and PPE on strike team, watch high/low pressure tests being performed</li>
+<li>Collect tally tags from PDA’s and record pressure and time of strike teams and permit entry, record time they need to get out based on ECO board BA tables</li>
+	<li>Maintain radio comms with strike team, update SITREP on ECO board, identifying number/location of casualties, request strike team air pressures at intervals</li>
+	<li>Co-ordinate entry and handover of further strike teams</li>
+	<li>Debrief</li>
+</ul></p>
+
+    <p><h3 id="when-is-ba-required">When is BA required? (HOTS)</h3>
+    <ul>
+        <li>Heated atmosphere</li>
+        <li>Oxygen deficient</li>
+        <li>Toxic atmosphere</li>
+        <li>Smoke/suspended particles</li>
+    </ul></p>
+    <p><h3 id="rules-of-ba">Rules of BA (METOPDOG)</h3>
+    <ul>
+        <li>M - Minimum 250bar (>80% full). 150bar for re-entry for a specific role (10mins max, typically a snatch and grab) </li>
+        <li>E - Report to ECO before entry</li>
+        <li>T - Teams of 2 as a minimum - exemptions may apply in confined spaces, when within line of sight of ECO, working from EWP, decontamination (HAZMAT)</li>
+        <li>O - OIC must authorise use of BA</li>
+        <li>P - PDA's take priority over all tasks</li>
+        <li>D - Don and doff in fresh air</li>
+        <li>O - One out, all out - whole team must exit together when one person has to</li>
+        <li>G - Guidelines to be considered - generally just use hose, escape following hose back if neccessary</li>
+    </ul></p>
+    <p>Working BA duration = cylinder pressure (bar)- 50bar (safety margin) x cylinder volume / Average consumption rate (60L/min). <br/> (300-50) x 6.8 / 60 = 28mins</p>
+</div>
+
+<div class="quiz-container">
+    <h2 id="ba-quiz">Breathing Apparatus Quiz</h2>
+
+<div class="question">
+    <p>1. How much air does a 6.8L cylinder at 300 bar contain?</p>
+    <label><input type="radio" name="q1" value="0">680L</label><br>
+    <label><input type="radio" name="q1" value="1">2040L</label><br>
+    <label><input type="radio" name="q1" value="0">3000L</label><br>
+    <label><input type="radio" name="q1" value="0">6800L</label><br>
+</div>
+
+<div class="question">
+    <p>2. What is the purpose of the Valve Group Assembly (VGA)?</p>
+    <label><input type="radio" name="q2" value="1">Reduce cylinder pressure to less than 9 bar</label><br>
+    <label><input type="radio" name="q2" value="0">Measure oxygen levels</label><br>
+    <label><input type="radio" name="q2" value="0">Sound the warning whistle</label><br>
+    <label><input type="radio" name="q2" value="0">Control the PDA</label><br>
+</div>
+
+<div class="question">
+    <p>3. At approximately what pressure does the warning whistle activate?</p>
+    <label><input type="radio" name="q3" value="0">100 bar</label><br>
+    <label><input type="radio" name="q3" value="0">75 bar</label><br>
+    <label><input type="radio" name="q3" value="1">55 bar</label><br>
+    <label><input type="radio" name="q3" value="0">25 bar</label><br>
+</div>
+
+<div class="question">
+    <p>4. What does the Lung Demand Valve (LDV) do?</p>
+    <label><input type="radio" name="q4" value="0">Measures cylinder pressure</label><br>
+    <label><input type="radio" name="q4" value="1">Supplies air when the wearer inhales</label><br>
+    <label><input type="radio" name="q4" value="0">Activates the PDA</label><br>
+    <label><input type="radio" name="q4" value="0">Controls radio communications</label><br>
+</div>
+
+<div class="question">
+    <p>5. During the pressure check, how much pressure loss is acceptable after turning the cylinder off for 1 minute?</p>
+    <label><input type="radio" name="q5" value="0">Less than 20 bar</label><br>
+    <label><input type="radio" name="q5" value="1">Less than 10 bar</label><br>
+    <label><input type="radio" name="q5" value="0">Less than 5 bar</label><br>
+    <label><input type="radio" name="q5" value="0">No pressure loss at all</label><br>
+</div>
+
+<div class="question">
+    <p>6. What confirms positive pressure inside the face mask?</p>
+    <label><input type="radio" name="q6" value="1">Air rushing out when two fingers are inserted into the mask seal</label><br>
+    <label><input type="radio" name="q6" value="0">The PDA sounding</label><br>
+    <label><input type="radio" name="q6" value="0">The warning whistle activating</label><br>
+    <label><input type="radio" name="q6" value="0">The pressure gauge reading 300 bar</label><br>
+</div>
+
+<div class="question">
+    <p>7. What does the Personal Distress Alarm (PDA) do after prolonged inactivity?</p>
+    <label><input type="radio" name="q7" value="0">Automatically opens the cylinder valve</label><br>
+    <label><input type="radio" name="q7" value="1">Sounds an alarm to alert others the wearer may be in trouble</label><br>
+    <label><input type="radio" name="q7" value="0">Contacts emergency services</label><br>
+    <label><input type="radio" name="q7" value="0">Supplies additional air</label><br>
+</div>
+
+<div class="question">
+    <p>8. What is the minimum cylinder pressure required before entering BA?</p>
+    <label><input type="radio" name="q8" value="0">200 bar</label><br>
+    <label><input type="radio" name="q8" value="0">225 bar</label><br>
+    <label><input type="radio" name="q8" value="1">250 bar</label><br>
+    <label><input type="radio" name="q8" value="0">300 bar</label><br>
+</div>
+
+<div class="question">
+    <p>9. What does the "H" in HOTS stand for?</p>
+    <label><input type="radio" name="q9" value="1">Heated atmosphere</label><br>
+    <label><input type="radio" name="q9" value="0">Hazardous materials</label><br>
+    <label><input type="radio" name="q9" value="0">High pressure</label><br>
+    <label><input type="radio" name="q9" value="0">Heavy smoke</label><br>
+</div>
+
+<div class="question">
+    <p>10. Under the Rules of BA (METOPDOG), what takes priority over all tasks?</p>
+    <label><input type="radio" name="q10" value="0">Following guidelines</label><br>
+    <label><input type="radio" name="q10" value="1">PDA alarms</label><br>
+    <label><input type="radio" name="q10" value="0">Maintaining radio contact</label><br>
+    <label><input type="radio" name="q10" value="0">Recording pressures</label><br>
+</div>
+
+<div class="question">
+    <p>11. What is the minimum team size for BA operations?</p>
+    <label><input type="radio" name="q11" value="0">1 person</label><br>
+    <label><input type="radio" name="q11" value="1">2 people</label><br>
+    <label><input type="radio" name="q11" value="0">3 people</label><br>
+    <label><input type="radio" name="q11" value="0">4 people</label><br>
+</div>
+
+<div class="question">
+    <p>12. Which of the following is an ECO responsibility?</p>
+    <label><input type="radio" name="q12" value="0">Entering the hazard area with the strike team</label><br>
+    <label><input type="radio" name="q12" value="1">Maintaining radio communications with strike teams</label><br>
+    <label><input type="radio" name="q12" value="0">Performing casualty extrication</label><br>
+    <label><input type="radio" name="q12" value="0">Providing first aid to casualties</label><br>
+</div>
+
+<div class="question">
+    <p>13. What does "One out, all out" mean?</p>
+    <label><input type="radio" name="q13" value="0">Only one person exits at a time</label><br>
+    <label><input type="radio" name="q13" value="0">Only the ECO can authorise exit</label><br>
+    <label><input type="radio" name="q13" value="1">The whole team exits when one member must leave</label><br>
+    <label><input type="radio" name="q13" value="0">One team enters while another exits</label><br>
+</div>
+
+<div class="question">
+    <p>14. What is the approximate working duration of a full 300 bar cylinder using the formula provided?</p>
+    <label><input type="radio" name="q14" value="0">18 minutes</label><br>
+    <label><input type="radio" name="q14" value="0">22 minutes</label><br>
+    <label><input type="radio" name="q14" value="1">28 minutes</label><br>
+    <label><input type="radio" name="q14" value="0">34 minutes</label><br>
+</div>
+
+<div class="question">
+    <p>15. How often must SCBA cylinders be hydrostatically tested?</p>
+    <label><input type="radio" name="q15" value="0">Every year</label><br>
+    <label><input type="radio" name="q15" value="0">Every 2 years</label><br>
+    <label><input type="radio" name="q15" value="1">Every 5 years</label><br>
+    <label><input type="radio" name="q15" value="0">Every 10 years</label><br>
+</div>
+
+    <button onclick="checkAnswers()">Submit</button>
+    <p id="result"></p>
+</div>
+<footer>
+    <p>Disclaimer: This website is for informational purposes only and is not affiliated with any registered training organization (RTO)</p>
+</footer>
+    
+</body>
+</html>

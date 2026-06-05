@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./topic.css">
+    <style>
+    </style>
+	<script src="script.js"defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+        <header>
+             <div id=menuButton class="menu-icon" onclick="toggleMenu()">☰</div>
+         <nav id="menu" class="hidden">
+        <a href="../index.html">Home</a>
+
+    <div class="menu-group">
+        <div class="menu-title-row">
+            <a href="./FirstAid.html" class="menu-main-link">First Aid</a>
+            <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+        </div>
+
+        <div class="submenu">
+            <a href="./FirstAid.html#primary-survey">Primary Survey</a>
+            <a href="./FirstAid.html#vital-signs-survey">Vital Signs Survey</a>
+            <a href="./FirstAid.html#secondary-survey">Secondary Survey</a>
+            <a href="./FirstAid.html#oxygen-position-reassurance">Oxygen, Position, Reassurance</a>
+            <a href="./FirstAid.html#first-aid-quiz">First Aid Quiz</a>
+        </div>
+    </div>
+
+    <div class="menu-group">
+       <div class="menu-title-row">
+           <a href="./FF.html" class="menu-main-link">Firefighting</a>
+           <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+       </div>
+       <div class="submenu">
+           <a href="./FF.html#fire-tetrahedron">Fire Tetrahedron</a>
+           <a href="./FF.html#fire-spread">Fire Spread</a>
+           <a href="./FF.html#classes-of-fire">Classes of Fire</a>
+           <a href="./FF.html#fire-terminology">Fire Terminology</a>
+           <a href="./FF.html#methods-of-extinguishment">Methods of Extinguishment</a>
+           <a href="./FF.html#fire-extinguisher-types">Fire Extinguisher Types</a>
+           <a href="./FF.html#firefighting-strategies">Firefighting Strategies and RECEO-VES</a>
+           <a href="./FF.html#pump-operations">Pump Operations</a>
+           <a href="./FF.html#firefighting-quiz">Firefighting Quiz</a>
+       </div>
+    </div>
+
+        <div class="menu-group">
+       <div class="menu-title-row">
+           <a href="./VerticalRescue.html" class="menu-main-link">Vertical Rescue</a>
+           <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+       </div>
+       <div class="submenu">
+           <a href="./VerticalRescue.html#response-preparation">Response preparation</a>
+           <a href="./VerticalRescue.html#hardware-and-software">Hardware and Software</a>
+           <a href="./VerticalRescue.html#scene-assessment">Scene assessment</a>
+           <a href="./VerticalRescue.html#establish-a-rescue-system">Establish a rescue system and ARCHER checks</a>
+           <a href="./VerticalRescue.html#perform-rescue">Perform rescue</a>
+           <a href="./VerticalRescue.html#conclude-rescue-operations">Conclude Rescue Operations</a>
+           <a href="./VerticalRescue.html#vertical-rescue-quiz">Vertical Rescue Quiz</a>
+       </div>
+    </div>
+
+        <div class="menu-group">
+       <div class="menu-title-row">
+           <a href="./RoadCrashRescue.html" class="menu-main-link">Road Crash Rescue</a>
+           <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+       </div>
+       <div class="submenu">
+           <a href="./RoadCrashRescue.html#preparation">Preparation</a>
+           <a href="./RoadCrashRescue.html#response">Response</a>
+           <a href="./RoadCrashRescue.html#incident-management">Incident management</a>
+           <a href="./RoadCrashRescue.html#gain-access">Gain access</a>
+           <a href="./RoadCrashRescue.html#emergency-care">Emergency care</a>
+           <a href="./RoadCrashRescue.html#disentanglement">Disentanglement</a>
+           <a href="./RoadCrashRescue.html#removal-and-transfer">Removal and transfer</a>
+           <a href="./RoadCrashRescue.html#termination">Termination</a>
+           <a href="./RoadCrashRescue.html#road-crash-rescue-quiz">Road Crash Rescue Quiz</a>
+       </div>
+    </div>
+
+            <div class="menu-group">
+       <div class="menu-title-row">
+           <a href="./ConfinedSpaceRescue.html" class="menu-main-link">Confined Space Rescue</a>
+           <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+       </div>
+       <div class="submenu">
+           <a href="./ConfinedSpaceRescue.html#what-is-a-confined-space">What is a confined space?</a>
+           <a href="./ConfinedSpaceRescue.html#confined-space-atmosphere">Dangers of confined space atmosphere</a>
+           <a href="./ConfinedSpaceRescue.html#gas-table">Noxious gas table</a>
+           <a href="./ConfinedSpaceRescue.html#testing-and-making-the-atmosphere-safe">Testing and making the atmosphere safe</a>
+           <a href="./ConfinedSpaceRescue.html#rescue-systems">Rescue systems</a>
+           <a href="./ConfinedSpaceRescue.html#confined-space-rescue-quiz">Confined Space Rescue Quiz</a>
+       </div>
+    </div>
+
+              <div class="menu-group">
+       <div class="menu-title-row">
+           <a href="./HAZMAT.html" class="menu-main-link">HAZMAT</a>
+           <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+       </div>
+       <div class="submenu">
+           <a href="./HAZMAT.html#initial-response">Initial response</a>
+           <a href="./HAZMAT.html#EIP-and-Hazchem-code">EIP and HAZCHEM code</a>
+           <a href="./HAZMAT.html#first-strike-action">First strike action</a>
+           <a href="./HAZMAT.html#decontamination">Decontamination</a>
+           <a href="./HAZMAT.html#hazard-classes">Hazard classes</a>
+           <a href="./HAZMAT.html#hazmat-quiz">HAZMAT Quiz</a>
+       </div>
+    </div>
+
+                  <div class="menu-group">
+       <div class="menu-title-row">
+           <a href="./BA.html" class="menu-main-link">Breathing Apparatus</a>
+           <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+       </div>
+       <div class="submenu">
+           <a href="./BA.html#components-of-scba">Components of SCBA</a>
+           <a href="./BA.html#scba-pressure-checks">SCBA pressure checks</a>
+           <a href="./BA.html#ECO-duties">ECO duties</a>
+           <a href="./BA.html#when-is-ba-required">When is BA required? (HOTS)</a>
+           <a href="./BA.html#rules-of-ba">Rules of BA (METOPDOG)</a>
+           <a href="./BA.html#ba-quiz">Breathing Apparatus Quiz</a>
+       </div>
+    </div>
+    </nav>
+
+      <h1>HAZMAT</h1>
+
+      <div class="SearchBar">
+     <i class="fa-solid fa-magnifying-glass search-icon" onclick="toggleSearch()"></i>
+    <input type="text" id="searchInput" placeholder="Search..."onkeyup="searchPage()" class="hidden-search">
+  </div>
+        </header>
+	<div class="container">
+
+<p>
+<h2 id="initial-response">Initial response</h2>
+<ul>
+    <li>Conduct safe approach. Initial stand-off distance of minimum 70m, park uphill and upwind</li>
+    <li>Vital sign survey</li>
+    <li>Hazard assessment – chemical identification, fire? Spill? Gas leak? Need to contain? People?</li>
+	<ul>
+		<li> Identify chemical, can use binoculars to see EIP (emergency information panels), or local knowledge, gas detectors. Can search ERG using name or UN number, or use ERG phone app</li>
+		<li> HAZMAT action guide (HAG) – sheet to fill out with chemical details, other details of incident such as appropriate PPE, firefighting, hazards</li>
+	</ul>
+        <li>Secure the scene – may need evacuation, use cones, establish hot, warm, cold zones</li>
+</ul>
+</p>
+
+<p> 
+<h2 id="EIP-and-Hazchem-code">Emergency information Panel and Hazchem code</h2>
+<img src="../assets/images/HAG.png" alt="HAG" width="400" class="float-img-right">
+<img src="../assets/images/EIP.png" alt="EIP" width="400" class="float-img-right">
+<ul>
+    <li>Phone number is provided to get specialist advice</li>
+    <li>Containment vs dilution</li>
+	<ul>
+		<li>Contain – prevent spillage entering drains or water</li>
+		<li>Dilute – substance may be washed with copious amounts of water</li>
+	</ul>
+    <li>HAZCHEM code</li>
+	<ul>
+		<li>Number indicates firefighting strategy</li>
+		<ol>
+			<li>Coarse spray (jets) – twist branch right</li>
+			<li>Fine spray (fog)- twist branch left</li>
+			<li>Foam</li>
+			<li>Dry agent</li>
+		</ol>
+		<li>First letter indicates PPE required and whether to dilute or contain spill</li>
+		<li>Second letter (if present) denotes Evacuation to be considered due to public safety hazard</li>
+	</ul>
+</ul>
+</p>
+
+<p>
+<h2 id="first-strike-action">First strike action</h2>
+<ul>
+	<li>Establish hot, warm, cold zones</li>
+	<ul>
+		<li> Hot zone: area around incident where contamination has occurred. Decontamination takes place between edge of hot and warm zones</li>
+		<li>Warm zone: outside the hot zone, back up crews on standby. PPE should be 1 level down from hot zone</li>
+		<li>Cold zone: area outside warm zone, for medical treatment, OIC and other support personnel, PPE is 1 level down from warm zone</li>
+	</ul>
+    <li>HAZMAT PPE</li>
+	<ul>
+		<li>LVL 1: LVL2 structural firefighting with respirator</li>
+		<li>LVL 2: Chemical splash suits with BA, wrists, ankles, hood taped up</li>
+		<li>LVL 3: Fully encapsulated Hazmat suit (with BA inside), wrists, ankles taped up</li>
+	</ul>
+	<li>isolate/contain spill, communicate with CRO may be able to close valves remotely</li>
+	<li>Initiate action based on HAG/ERG/Hazchem code</li>
+	<li>Follow the principle of least exposure (least number of people, time, amount, and wear required PPE)</li>
+	<li>May be able to contain small spills using overdrum. Get barrel onto lid, then put overdrum over and screw lid down by twisting it.</li>
+	<li>Bring/organise someone to bring HAZMAT trailer to location</li>
+	<li>Utilise basket stretcher on wheels</li>
+</ul>
+</p>
+ 
+<p>
+<h2 id="decontamination">Decontamination</h2>
+<ul>
+	<li>Occurs in warm zone, should be bunded to contain chemical run off from suits.</li>
+	<li>Can have wet or dry decontamination. Dry should be used if the chemical reacts violently/unfavourably with water</li>
+	<ul>
+		<li>Wet involves washing of person with water, dry involves removal of contaminants by brushing or vacuum</li>
+		<li>Using firehose to wet decon, use a gentle spray to ensure all water is contained in bund. Wet decon should occur head to toe, they turn around, one foot decon’d at a time and placed in warm zone. The person with less air in the team of 2 should be decon’d first (after casualty)</li>
+	</ul>
+	<li>Partial decontamination of casualty/rescuer can also be performed in a safety shower prior if there is one within the hot zone.</li>
+</ul>
+</p>
+
+<p>
+<h2 id="hazard-classes">Hazard classes</h2>
+    <ul>
+        <li>Class 1: Explosives</li>
+        <li>Class 2: Gases</li>
+        <li>Class 3: Flammable liquids</li>
+        <li>Class 4: Flammable solids</li>
+        <li>Class 5: Oxidising substances and organic peroxides</li>
+        <li>Class 6: Toxic and infectious substances</li>
+        <li>Class 7: Radioactive material</li>
+        <li>Class 8: Corrosive substances</li>
+        <li>Class 9: Miscellaneous dangerous goods</li>
+    </ul>
+</p>
+</div>
+
+<div class="quiz-container">
+  <h2 id="hazmat-quiz">Hazmat Quiz</h2>
+<div class="question">
+    <p>1. What is the minimum initial stand-off distance for a HAZMAT incident?</p>
+    <label><input type="radio" name="q1" value="0">20m</label><br>
+    <label><input type="radio" name="q1" value="0">50m</label><br>
+    <label><input type="radio" name="q1" value="1">70m</label><br>
+    <label><input type="radio" name="q1" value="0">100m</label><br>
+</div>
+
+<div class="question">
+    <p>2. Where should appliances ideally be parked at a HAZMAT incident?</p>
+    <label><input type="radio" name="q2" value="0">Downhill and downwind</label><br>
+    <label><input type="radio" name="q2" value="1">Uphill and upwind</label><br>
+    <label><input type="radio" name="q2" value="0">Near storm drains</label><br>
+    <label><input type="radio" name="q2" value="0">Inside the hot zone</label><br>
+</div>
+
+<div class="question">
+    <p>3. What can be used to identify chemicals from a safe distance?</p>
+    <label><input type="radio" name="q3" value="0">Binoculars</label><br>
+    <label><input type="radio" name="q3" value="0">Emergency Information Panels</label><br>
+    <label><input type="radio" name="q3" value="0">ERG phone app</label><br>
+    <label><input type="radio" name="q3" value="1">All of the above</label><br>
+</div>
+
+<div class="question">
+    <p>4. What does HAG stand for?</p>
+    <label><input type="radio" name="q4" value="0">Hazard Action Group</label><br>
+    <label><input type="radio" name="q4" value="1">HAZMAT Action Guide</label><br>
+    <label><input type="radio" name="q4" value="0">Hazard Assessment Guide</label><br>
+    <label><input type="radio" name="q4" value="0">Hazardous Area Guide</label><br>
+</div>
+
+<div class="question">
+    <p>5. What does the first letter of a HAZCHEM code indicate?</p>
+    <label><input type="radio" name="q5" value="0">Hazard class</label><br>
+    <label><input type="radio" name="q5" value="1">PPE required and whether to dilute or contain</label><br>
+    <label><input type="radio" name="q5" value="0">The UN number</label><br>
+    <label><input type="radio" name="q5" value="0">Evacuation distance</label><br>
+</div>
+
+<div class="question">
+    <p>6. What does the second letter of a HAZCHEM code indicate?</p>
+    <label><input type="radio" name="q6" value="0">Type of foam required</label><br>
+    <label><input type="radio" name="q6" value="0">Required gas detector</label><br>
+    <label><input type="radio" name="q6" value="1">Evacuation should be considered</label><br>
+    <label><input type="radio" name="q6" value="0">Amount of water to use</label><br>
+</div>
+
+<div class="question">
+    <p>7. What is the purpose of the hot zone?</p>
+    <label><input type="radio" name="q7" value="0">Medical treatment area</label><br>
+    <label><input type="radio" name="q7" value="1">Area where contamination has occurred</label><br>
+    <label><input type="radio" name="q7" value="0">Equipment storage area</label><br>
+    <label><input type="radio" name="q7" value="0">Area for media briefings</label><br>
+</div>
+
+<div class="question">
+    <p>8. What PPE level uses a fully encapsulated suit with BA inside?</p>
+    <label><input type="radio" name="q8" value="0">Level 1</label><br>
+    <label><input type="radio" name="q8" value="0">Level 2</label><br>
+    <label><input type="radio" name="q8" value="1">Level 3</label><br>
+    <label><input type="radio" name="q8" value="0">Level 4</label><br>
+</div>
+
+<div class="question">
+    <p>9. What principle should responders follow at HAZMAT incidents?</p>
+    <label><input type="radio" name="q9" value="0">Maximum exposure</label><br>
+    <label><input type="radio" name="q9" value="1">Least exposure</label><br>
+    <label><input type="radio" name="q9" value="0">Rapid entry</label><br>
+    <label><input type="radio" name="q9" value="0">Continuous offensive attack</label><br>
+</div>
+
+<div class="question">
+    <p>10. What is an overdrum used for?</p>
+    <label><input type="radio" name="q10" value="0">Measuring toxic gases</label><br>
+    <label><input type="radio" name="q10" value="1">Containing small leaking barrels</label><br>
+    <label><input type="radio" name="q10" value="0">Ventilating confined spaces</label><br>
+    <label><input type="radio" name="q10" value="0">Holding firefighting foam</label><br>
+</div>
+
+<div class="question">
+    <p>11. Where does decontamination occur?</p>
+    <label><input type="radio" name="q11" value="0">Hot zone</label><br>
+    <label><input type="radio" name="q11" value="1">Warm zone</label><br>
+    <label><input type="radio" name="q11" value="0">Cold zone</label><br>
+    <label><input type="radio" name="q11" value="0">Safe haven</label><br>
+</div>
+
+<div class="question">
+    <p>12. When should dry decontamination be used?</p>
+    <label><input type="radio" name="q12" value="0">When there is no water supply</label><br>
+    <label><input type="radio" name="q12" value="1">When chemicals react unfavourably with water</label><br>
+    <label><input type="radio" name="q12" value="0">For radioactive materials only</label><br>
+    <label><input type="radio" name="q12" value="0">Only during training exercises</label><br>
+</div>
+
+<div class="question">
+    <p>13. During wet decontamination, which casualty should be decontaminated first in a team of two?</p>
+    <label><input type="radio" name="q13" value="0">The team leader</label><br>
+    <label><input type="radio" name="q13" value="1">The person with less air remaining</label><br>
+    <label><input type="radio" name="q13" value="0">The tallest person</label><br>
+    <label><input type="radio" name="q13" value="0">The least contaminated person</label><br>
+</div>
+
+<div class="question">
+    <p>14. Which hazard class covers corrosive substances?</p>
+    <label><input type="radio" name="q14" value="0">Class 5</label><br>
+    <label><input type="radio" name="q14" value="0">Class 6</label><br>
+    <label><input type="radio" name="q14" value="0">Class 7</label><br>
+    <label><input type="radio" name="q14" value="1">Class 8</label><br>
+</div>
+
+<div class="question">
+    <p>15. Which hazard class covers flammable liquids?</p>
+    <label><input type="radio" name="q15" value="0">Class 2</label><br>
+    <label><input type="radio" name="q15" value="1">Class 3</label><br>
+    <label><input type="radio" name="q15" value="0">Class 4</label><br>
+    <label><input type="radio" name="q15" value="0">Class 9</label><br>
+</div>
+  <button onclick="checkAnswers()">Submit</button>
+
+  <p id="result"></p>
+<footer>
+    <p>Disclaimer: This website is for informational purposes only and is not affiliated with any registered training organization (RTO)</p>
+</footer>
+
+</body>
+</html>

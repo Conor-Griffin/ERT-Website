@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ERT MVP</title>
+    <link rel="stylesheet" href="./style.css" />
+<style>
+</style>
+<script src="indexscript.js"defer></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+ <header>
+
+             <div id=menuButton class="menu-icon" onclick="toggleMenu()">☰</div>
+         <nav id="menu" class="hidden">
+        <a href="./index.html">Home</a>
+
+    <div class="menu-group">
+        <div class="menu-title-row">
+            <a href="./Topics/FirstAid.html" class="menu-main-link">First Aid</a>
+            <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+        </div>
+
+        <div class="submenu">
+            <a href="./Topics/FirstAid.html#primary-survey">Primary Survey</a>
+            <a href="./Topics/FirstAid.html#vital-signs-survey">Vital Signs Survey</a>
+            <a href="./Topics/FirstAid.html#secondary-survey">Secondary Survey</a>
+            <a href="./Topics/FirstAid.html#oxygen-position-reassurance">Oxygen, Position, Reassurance</a>
+            <a href="./Topics/FirstAid.html#first-aid-quiz">First Aid Quiz</a>
+        </div>
+    </div>
+
+    <div class="menu-group">
+       <div class="menu-title-row">
+           <a href="./Topics/FF.html" class="menu-main-link">Firefighting</a>
+           <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+       </div>
+       <div class="submenu">
+           <a href="./Topics/FF.html#fire-tetrahedron">Fire Tetrahedron</a>
+           <a href="./Topics/FF.html#fire-spread">Fire Spread</a>
+           <a href="./Topics/FF.html#classes-of-fire">Classes of Fire</a>
+           <a href="./Topics/FF.html#fire-terminology">Fire Terminology</a>
+           <a href="./Topics/FF.html#methods-of-extinguishment">Methods of Extinguishment</a>
+           <a href="./Topics/FF.html#fire-extinguisher-types">Fire Extinguisher Types</a>
+           <a href="./Topics/FF.html#firefighting-strategies">Firefighting Strategies and RECEO-VES</a>
+           <a href="./Topics/FF.html#pump-operations">Pump Operations</a>
+           <a href="./Topics/FF.html#firefighting-quiz">Firefighting Quiz</a>
+       </div>
+    </div>
+
+        <div class="menu-group">
+       <div class="menu-title-row">
+           <a href="./Topics/VerticalRescue.html" class="menu-main-link">Vertical Rescue</a>
+           <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+       </div>
+       <div class="submenu">
+           <a href="./Topics/VerticalRescue.html#response-preparation">Response preparation</a>
+           <a href="./Topics/VerticalRescue.html#hardware-and-software">Hardware and Software</a>
+           <a href="./Topics/VerticalRescue.html#scene-assessment">Scene assessment</a>
+           <a href="./Topics/VerticalRescue.html#establish-a-rescue-system">Establish a rescue system and ARCHER checks</a>
+           <a href="./Topics/VerticalRescue.html#perform-rescue">Perform rescue</a>
+           <a href="./Topics/VerticalRescue.html#conclude-rescue-operations">Conclude Rescue Operations</a>
+           <a href="./Topics/VerticalRescue.html#vertical-rescue-quiz">Vertical Rescue Quiz</a>
+       </div>
+    </div>
+
+        <div class="menu-group">
+       <div class="menu-title-row">
+           <a href="./Topics/RoadCrashRescue.html" class="menu-main-link">Road Crash Rescue</a>
+           <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+       </div>
+       <div class="submenu">
+           <a href="./Topics/RoadCrashRescue.html#preparation">Preparation</a>
+           <a href="./Topics/RoadCrashRescue.html#response">Response</a>
+           <a href="./Topics/RoadCrashRescue.html#incident-management">Incident management</a>
+           <a href="./Topics/RoadCrashRescue.html#gain-access">Gain access</a>
+           <a href="./Topics/RoadCrashRescue.html#emergency-care">Emergency care</a>
+           <a href="./Topics/RoadCrashRescue.html#disentanglement">Disentanglement</a>
+           <a href="./Topics/RoadCrashRescue.html#removal-and-transfer">Removal and transfer</a>
+           <a href="./Topics/RoadCrashRescue.html#termination">Termination</a>
+           <a href="./Topics/RoadCrashRescue.html#road-crash-rescue-quiz">Road Crash Rescue Quiz</a>
+       </div>
+    </div>
+
+            <div class="menu-group">
+       <div class="menu-title-row">
+           <a href="./Topics/ConfinedSpaceRescue.html" class="menu-main-link">Confined Space Rescue</a>
+           <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+       </div>
+       <div class="submenu">
+           <a href="./Topics/ConfinedSpaceRescue.html#what-is-a-confined-space">What is a confined space?</a>
+           <a href="./Topics/ConfinedSpaceRescue.html#confined-space-atmosphere">Dangers of confined space atmosphere</a>
+           <a href="./Topics/ConfinedSpaceRescue.html#gas-table">Noxious gas table</a>
+           <a href="./Topics/ConfinedSpaceRescue.html#testing-and-making-the-atmosphere-safe">Testing and making the atmosphere safe</a>
+           <a href="./Topics/ConfinedSpaceRescue.html#rescue-systems">Rescue systems</a>
+           <a href="./Topics/ConfinedSpaceRescue.html#confined-space-rescue-quiz">Confined Space Rescue Quiz</a>
+       </div>
+    </div>
+
+              <div class="menu-group">
+       <div class="menu-title-row">
+           <a href="./Topics/HAZMAT.html" class="menu-main-link">HAZMAT</a>
+           <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+       </div>
+       <div class="submenu">
+           <a href="./Topics/HAZMAT.html#initial-response">Initial response</a>
+           <a href="./Topics/HAZMAT.html#EIP-and-Hazchem-code">EIP and HAZCHEM code</a>
+           <a href="./Topics/HAZMAT.html#first-strike-action">First strike action</a>
+           <a href="./Topics/HAZMAT.html#decontamination">Decontamination</a>
+           <a href="./Topics/HAZMAT.html#hazard-classes">Hazard classes</a>
+           <a href="./Topics/HAZMAT.html#hazmat-quiz">HAZMAT Quiz</a>
+       </div>
+    </div>
+
+                  <div class="menu-group">
+       <div class="menu-title-row">
+           <a href="./Topics/BA.html" class="menu-main-link">Breathing Apparatus</a>
+           <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+       </div>
+       <div class="submenu">
+           <a href="./Topics/BA.html#components-of-scba">Components of SCBA</a>
+           <a href="./Topics/BA.html#scba-pressure-checks">SCBA pressure checks</a>
+           <a href="./Topics/BA.html#ECO-duties">ECO duties</a>
+           <a href="./Topics/BA.html#when-is-ba-required">When is BA required? (HOTS)</a>
+           <a href="./Topics/BA.html#rules-of-ba">Rules of BA (METOPDOG)</a>
+           <a href="./Topics/BA.html#ba-quiz">Breathing Apparatus Quiz</a>
+       </div>
+    </div>
+    </nav>
+    
+  <div class="title">
+  <img class=hidden src="./assets/images/LOGO.png" alt="ERT" height="80">
+  <h1>Emergency Response</h1>
+  </div>
+  <div class="SearchBar">
+     <i class="fa-solid fa-magnifying-glass search-icon" onclick="toggleSearch()"></i>
+    <input type="text" id="searchInput" placeholder="Search..."onkeyup="searchPage()" class="hidden-search">
+  </div>
+   </header>
+ <div class="container">
+  
+    <div class="grid-container">
+      <a href=./Topics/FirstAid.html><div class="grid-item">
+        <div class="label">First Aid</div>
+        <img src="./assets/images/REDCROSS.png" alt="ERT" height="200">
+      </div></a>
+      <a href=./Topics/FF.html><div class="grid-item">
+        <div class="label">Firefighting</div>
+        <img src="./assets/images/firefighting-pic2.png" alt="ERT" height="200">
+      </div></a>
+      <a href=./Topics/RoadCrashRescue.html><div class="grid-item">
+        <div class="label">Road Crash Rescue</div>
+        <img src="./assets/images/RCR.png" alt="Cars" height="200">
+      </div></a>
+      <a href=./Topics/VerticalRescue.html><div class="grid-item">
+        <div class="label">Vertical Rescue</div>
+        <img src="./assets/images/VRESCUE.png" alt="Perth" height="200">
+      </div></a>
+      <a href=./Topics/ConfinedSpaceRescue.html><div class="grid-item">
+        <div class="label">Confined Space Rescue</div>
+        <img src="./assets/images/CSR.png" alt="Confined Space Rescue" height="200">
+      </div></a>
+      <a href=./Topics/HAZMAT.html><div class="grid-item">
+        <div class="label">HAZMAT</div>
+        <img src="./assets/images/HAZMAT2.png" alt="HAZMAT" height="200">
+      </div></a>
+      <a href=./Topics/BA.html><div class="grid-item">
+        <div class="label">Breathing Apparatus</div>
+        <img src="./assets/images/BA.png" alt="Breathing Apparatus" height="200">
+      </div></a>
+    </div>
+</div>
+    
+<footer>
+    <p>Disclaimer: This website is for informational purposes only and is not affiliated with any registered training organization (RTO)</p>
+</footer>
+</body>
+</html>

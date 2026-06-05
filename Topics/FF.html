@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./topic.css">
+    <style>
+        
+    </style>
+    <script src="script.js"defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+        <header>
+             <div id=menuButton class="menu-icon" onclick="toggleMenu()">☰</div>
+         <nav id="menu" class="hidden">
+        <a href="../index.html">Home</a>
+
+    <div class="menu-group">
+        <div class="menu-title-row">
+            <a href="./FirstAid.html" class="menu-main-link">First Aid</a>
+            <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+        </div>
+
+        <div class="submenu">
+            <a href="./FirstAid.html#primary-survey">Primary Survey</a>
+            <a href="./FirstAid.html#vital-signs-survey">Vital Signs Survey</a>
+            <a href="./FirstAid.html#secondary-survey">Secondary Survey</a>
+            <a href="./FirstAid.html#oxygen-position-reassurance">Oxygen, Position, Reassurance</a>
+            <a href="./FirstAid.html#first-aid-quiz">First Aid Quiz</a>
+        </div>
+    </div>
+
+    <div class="menu-group">
+       <div class="menu-title-row">
+           <a href="./FF.html" class="menu-main-link">Firefighting</a>
+           <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+       </div>
+       <div class="submenu">
+           <a href="./FF.html#fire-tetrahedron">Fire Tetrahedron</a>
+           <a href="./FF.html#fire-spread">Fire Spread</a>
+           <a href="./FF.html#classes-of-fire">Classes of Fire</a>
+           <a href="./FF.html#fire-terminology">Fire Terminology</a>
+           <a href="./FF.html#methods-of-extinguishment">Methods of Extinguishment</a>
+           <a href="./FF.html#fire-extinguisher-types">Fire Extinguisher Types</a>
+           <a href="./FF.html#firefighting-strategies">Firefighting Strategies and RECEO-VES</a>
+           <a href="./FF.html#pump-operations">Pump Operations</a>
+           <a href="./FF.html#firefighting-quiz">Firefighting Quiz</a>
+       </div>
+    </div>
+
+        <div class="menu-group">
+       <div class="menu-title-row">
+           <a href="./VerticalRescue.html" class="menu-main-link">Vertical Rescue</a>
+           <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+       </div>
+       <div class="submenu">
+           <a href="./VerticalRescue.html#response-preparation">Response preparation</a>
+           <a href="./VerticalRescue.html#hardware-and-software">Hardware and Software</a>
+           <a href="./VerticalRescue.html#scene-assessment">Scene assessment</a>
+           <a href="./VerticalRescue.html#establish-a-rescue-system">Establish a rescue system and ARCHER checks</a>
+           <a href="./VerticalRescue.html#perform-rescue">Perform rescue</a>
+           <a href="./VerticalRescue.html#conclude-rescue-operations">Conclude Rescue Operations</a>
+           <a href="./VerticalRescue.html#vertical-rescue-quiz">Vertical Rescue Quiz</a>
+       </div>
+    </div>
+
+        <div class="menu-group">
+       <div class="menu-title-row">
+           <a href="./RoadCrashRescue.html" class="menu-main-link">Road Crash Rescue</a>
+           <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+       </div>
+       <div class="submenu">
+           <a href="./RoadCrashRescue.html#preparation">Preparation</a>
+           <a href="./RoadCrashRescue.html#response">Response</a>
+           <a href="./RoadCrashRescue.html#incident-management">Incident management</a>
+           <a href="./RoadCrashRescue.html#gain-access">Gain access</a>
+           <a href="./RoadCrashRescue.html#emergency-care">Emergency care</a>
+           <a href="./RoadCrashRescue.html#disentanglement">Disentanglement</a>
+           <a href="./RoadCrashRescue.html#removal-and-transfer">Removal and transfer</a>
+           <a href="./RoadCrashRescue.html#termination">Termination</a>
+           <a href="./RoadCrashRescue.html#road-crash-rescue-quiz">Road Crash Rescue Quiz</a>
+       </div>
+    </div>
+
+            <div class="menu-group">
+       <div class="menu-title-row">
+           <a href="./ConfinedSpaceRescue.html" class="menu-main-link">Confined Space Rescue</a>
+           <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+       </div>
+       <div class="submenu">
+           <a href="./ConfinedSpaceRescue.html#what-is-a-confined-space">What is a confined space?</a>
+           <a href="./ConfinedSpaceRescue.html#confined-space-atmosphere">Dangers of confined space atmosphere</a>
+           <a href="./ConfinedSpaceRescue.html#gas-table">Noxious gas table</a>
+           <a href="./ConfinedSpaceRescue.html#testing-and-making-the-atmosphere-safe">Testing and making the atmosphere safe</a>
+           <a href="./ConfinedSpaceRescue.html#rescue-systems">Rescue systems</a>
+           <a href="./ConfinedSpaceRescue.html#confined-space-rescue-quiz">Confined Space Rescue Quiz</a>
+       </div>
+    </div>
+
+              <div class="menu-group">
+       <div class="menu-title-row">
+           <a href="./HAZMAT.html" class="menu-main-link">HAZMAT</a>
+           <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+       </div>
+       <div class="submenu">
+           <a href="./HAZMAT.html#initial-response">Initial response</a>
+           <a href="./HAZMAT.html#EIP-and-Hazchem-code">EIP and HAZCHEM code</a>
+           <a href="./HAZMAT.html#first-strike-action">First strike action</a>
+           <a href="./HAZMAT.html#decontamination">Decontamination</a>
+           <a href="./HAZMAT.html#hazard-classes">Hazard classes</a>
+           <a href="./HAZMAT.html#hazmat-quiz">HAZMAT Quiz</a>
+       </div>
+    </div>
+
+                  <div class="menu-group">
+       <div class="menu-title-row">
+           <a href="./BA.html" class="menu-main-link">Breathing Apparatus</a>
+           <span class="arrow" onclick="toggleSubmenu(this)">▾</span>
+       </div>
+       <div class="submenu">
+           <a href="./BA.html#components-of-scba">Components of SCBA</a>
+           <a href="./BA.html#scba-pressure-checks">SCBA pressure checks</a>
+           <a href="./BA.html#ECO-duties">ECO duties</a>
+           <a href="./BA.html#when-is-ba-required">When is BA required? (HOTS)</a>
+           <a href="./BA.html#rules-of-ba">Rules of BA (METOPDOG)</a>
+           <a href="./BA.html#ba-quiz">Breathing Apparatus Quiz</a>
+       </div>
+    </div>
+    </nav>
+
+      <h1>Firefighting</h1>
+
+      <div class="SearchBar">
+     <i class="fa-solid fa-magnifying-glass search-icon" onclick="toggleSearch()"></i>
+    <input type="text" id="searchInput" placeholder="Search..."onkeyup="searchPage()" class="hidden-search">
+  </div>
+        </header>
+<div class="container">
+
+<h2>Understanding Fire</h2>
+     <img src="../assets/images/Tetrahedron.png" alt="Fire Tetrahedron" width="400" class="float-img-right">
+<p><h3 id="fire-tetrahedron">Fire tetrahedron and combustion</h3>
+Fire is a result of the combustion process, which is the oxidation of a fuel which produces heat and light, water and carbon dioxide and oxides of various other elements. Since this reaction is exothermic, it self propagates (fire spreads) as the heat produced vaporises more fuel (pyrolysis) which will then burn</p>
+<p>Fire tetrahedron consists of the presence of fuel, heat and oxygen, and requires a chemical chain reaction</p>
+<p><h3 id="fire-spread">Fire spread</h3>
+Fire spreads through conduction, convection, radiation and direct flame contact
+<ul>
+	<li>Conduction – heat transfer through physical contact, is much higher for substances that are good conductors like metal</li>
+	<li>Convection – heat transfer that liquids and gases that involve convection currents, due to heating liquids and gases makes them less dense and they move up, very apparent in building fires where the hot gases go to the upper floors </li>
+	<li>Radiation – heat transfer through electromagnetic waves, can transfer across a vacuum. Radiation may be transmitted (pass through without warming), absorbed (and warmed) or reflected.</li>
+	<li>Direct flame contact – rapid heat transfer to localised area through direct flame contact</li>
+</ul>
+</p>
+<p><h3 id="classes-of-fire">Classes of Fire</h3>
+<ul>
+        <li>Class A: solid combustibles (wood, paper, fabric)</li>
+        <li>Class B: flammable liquids (gasoline, oil, paint)</li>
+        <li>Class C: flammable gases (propane, butane, methane)</li>
+        <li>Class D: combustible metals (magnesium, titanium, aluminum)</li>
+        <li>Class E: Electrical fires involving live wires</li>
+        <li>Class F: cooking oils and fats</li>
+    </ul></p>
+
+<h3 id="fire-terminology">Fire Terminology</h3>
+<ul>
+<li>Flashpoint – lowest temp the substance will ‘flash’ when exposed to ignition source, won’t sustain combustion once ignition source is removed</li>
+<li>Fire point – lowest temp the substance will produce a ‘fire’ when exposed to ignition source, will sustained combustion once ignition source removed</li>
+<li>Auto-ignition temp – lowest temp substance will spontaneously ignite without an ignition source</li>
+<li>Spontaneous combustion  - when combustion results from internal heating through rapid oxidation, such as the heat that builds up in an unturned compost heap</li>
+<li>Neutral plane – indicated by the layer of smoke sitting above clean air, the lower the neutral plane the hotter the room is. Can be identified from exterior by wetting door and observing where it steams off. </li>
+<li>Flammable/explosive limits – need the right mix of fuel and oxygen in order to burn. Each fuel has it’s own upper (UEL) and lower (LEL) explosive limits. Below the LEL means insufficient fuel, above UEL means too much fuel. In between LEL and UEL is the flammable/explosive range. </li>
+<li>Pyrolysis – thermal decomposition solid/liquid to a gas/vapour state</li>
+<li>Flashover – the transition from having a fire in the room to the whole room being on fire, typically happens at around 600deg.C as that is the auto-ignition temperature of CO (a byproduct of incomplete combustion. Indicators of imminent flashover:</li>
+	<ul>
+	<li> Rapid increase in temperature</li>
+	<li>Rapid dropping of the neutral plane</li>
+	<li>Rapid pyrolysis of contents of the room</li>
+	<li>Dancing angels – the rollover of unburned combustible gases accumulating in ceiling, can create a sea of flames that look like dancing angels</li>
+<br><iframe width="560" height="315" src="https://www.youtube.com/embed/4H5oFCUTdSw?si=lo-8yXzEGU9sqzzy" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><br>
+    </ul>
+<br><li>Back draft – introducing oxygen (by opening door or window), rapidly moving an oxygen starved fire from above the UEL to within the explosive range causing an explosion out the window/door. Indicators:</li>
+    <ul>
+        <li>Thick, dense, dark smoke – signs of incomplete combustion</li>
+        <li>smoke pulsing from openings, air being drawn in through bottom</li>
+        <li>Whistling/roaring due to fast movement of air through openings</li>
+        <li>Turbulence in neutral plane</li>
+<br><iframe width="560" height="315" src="https://www.youtube.com/embed/hJNu1O-TEwc?si=ZgDhA46IzicL3n0M" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><br>
+    </ul>
+</ul>
+
+<h2>Fighting Fire</h2>
+<p><h3 id="methods-of-extinguishment">Methods of extinguishment</h3>
+The below methods are used often together to extinguish fires, targeting the fire tetrahedron
+<ul>
+<li>Starvation – limiting fuel by isolating valve or back burning or creating a firebreak, essentially removing matter in the vicinity that is combustible so it runs out</li>
+<li>Smothering – limiting oxygen, with a fire blanket or closing a door to a room that is on fire</li>
+<li>Cooling – limiting heat, water is used due to its high specific heat capacity and high latent heat of vaporisation</li>
+<li>Stopping the chain reaction – intermediate particles are formed in the combustion process called free radicals, by preventing these free radicals from reacting with each other with DCP extinguisher, you interrupt the chain reaction</li>
+</ul>
+</p>
+
+<p><h3 id="fire-extinguisher-types">Fire extinguisher types</h3>
+    <ul>
+        <li>Follow the PASS technique: Pull, Aim, Squeeze, Sweep</li>
+        <li>Water: for Class A fires only</li>
+        <li>Foam: for Class A and B fires, best option for flammable liquids</li>
+        <li>Dry Chemical Powder: for Class A, B, C, D and E fires</li>
+        <li>CO2: mainly for electrical fires, works best in substations</li>
+        <li>Wet Chemical: for Class F fires</li>
+    </ul></p>
+
+<p><h3 id="firefighting-strategies">Firefighting Strategies and tactics</h3>
+<p>Primary size up (OIC) to determine nature and location of emergency, possible HAZMAT, identify number of casualties, obtain local knowledge</p>
+<p>Secondary size up (OIC) is a 360 walkaround to identify seat of fire (use thermal imaging camera) and possible entry/exit points, check for casualties on the perimeter.</p>
+<p>Defensive firefighting – building is lost/fire is too involved to permit entry so just ‘surround and drown’. If flashover or backdraft is likely, defensive firefighting should be used.</p>
+<p>Offensive firefighting – building is deemed safe enough for entry/risk is worth reward, strike teams enter and attack the fire directly and indirectly.
+    <ul>
+        <li>Direct attack – spraying stream of water directly onto seat of fire where fuel is</li>
+        <li>Indirect attack – pulsing water into hot gas layer to cool it, using fog spray pattern</li>
+    </ul>
+</p>
+
+<p>Firefighting procedure (RECEO-VES):
+    <ol>
+        <li>Rescue – rescue casualties, first aid</li>
+        <ul>
+            <li>Primary search team is to locate casualties and confine the main fire, Secondary search team is to find remaining casualties.</li>
+            <li>Spaces should be searched room by room, floor by floor unless given other information about location of casualties. Either a Right or Left hand sweeping search must be conducted in each room.</li>
+        </ul>
+        <li>Exposures – protection of fire threatened property or fuel sources</li>
+        <li>Containment – deploying hoses to exterior to prevent fire spread, through windows/doors or through offensive measures</li>
+        <li>Extinguish – apply appropriate extinguishing media</li>
+        <li>Overhaul – ensure complete extinguishment of fire and scene safety, use thermal imaging camera to identify hotspots, pull apart and cool </li>
+        <li>Ventilation – ventilate to improve atmospheric conditions, prevent buildup of combustible gases</li>
+        <ul>
+            <li>Natural ventilation – should be performed by first opening downwind exits, then upwind exits if necessary. Ideally windows upwind opened at the lowest point and windows downwind at the highest point.</li>
+            <li>Mechanical ventilation – through fans or through hydraulic ventilation where a cone of water is sprayed from inside to outside through an opening, creating a vacuum inside the room</li>
+            <li>Vertical ventilation – convection currents carry hot gases upwards, upstairs to highest points in building. Making openings above fire, at roof level lets these gases escape</li>
+            <li>Horizontal ventilation – opening windows on 2 opposite sides of a room/building, can be natural or mechanical.</li>
+        </ul>
+        <li>Environment – minimise impact of the fire on the environment, i.e. prevent runoff into waterways</li>
+        <li>Salvage – saving property involved or adjacent to fire from sustaining further damage</li>
+</ol>
+</p>
+
+<h3 id="pump-operations">Pump Operations</h3>
+<p>Pumps may be independent or powered by vehicles engine. In appliance mounted pumps, there is a Power Take Off (PTO) which diverts engine power to the pump, hence the vehicle’s engine needs to be on, and PTO engaged before turning pump on.</p>
+<p>When targeting 7bar pressure at the branch, pump operator should account for friction loss:
+    <ul>
+        <li>64mm hose  per 30m hose length at 250L/min – 0.2bar</li>
+        <li>38mm hose per 30m hose length at 250L/min – 1bar</li>
+        <li>10m elevation gain – 1bar</li>
+    </ul>
+</p>
+<p>Water sources:
+    <ul>
+        <li>Closed/reticulated water sources – hydrants, provide additional steady pressure</li>
+        <li>Open/static water sources – dams, pools, rivers etc, no additional pressure, requires drafting. This water is unfiltered and salty, can cause issues with pump. Last resort.
+    </ul></p>
+
+<p>Water hammer – occurs when ball valves or branch is turned on and off too quickly and can uncouple or damage hoses</p>
+<p>Cavitation - occurs when there is greater output of water than input of water in the pump, which causes formation of bubbles which implode along impellor surface damaging the pump.</p>
+
+
+
+
+</div>
+
+<div class="quiz-container">
+    <h2 id="firefighting-quiz">Firefighting Quiz</h2>
+<div class="question">
+    <p>1. What isn't required to start a fire?</p>
+    <label><input type="radio" name="q1" value="1">Ignition source</label><br>
+    <label><input type="radio" name="q1" value="0">Fuel</label><br>
+    <label><input type="radio" name="q1" value="0">Oxygen</label><br>
+    <label><input type="radio" name="q1" value="0">Heat</label><br>
+</div>
+
+<div class="question">
+    <p>2. What type of heat transfer occurs through physical contact?</p>
+    <label><input type="radio" name="q2" value="1">Conduction</label><br>
+    <label><input type="radio" name="q2" value="0">Convection</label><br>
+    <label><input type="radio" name="q2" value="0">Radiation</label><br>
+    <label><input type="radio" name="q2" value="0">Direct flame contact</label><br>
+</div>
+
+<div class="question">
+    <p>3. What class of fire involves flammable liquids?</p>
+    <label><input type="radio" name="q3" value="0">Class A</label><br>
+    <label><input type="radio" name="q3" value="1">Class B</label><br>
+    <label><input type="radio" name="q3" value="0">Class C</label><br>
+    <label><input type="radio" name="q3" value="0">Class F</label><br>
+</div>
+
+<div class="question">
+    <p>4. What is the lowest temperature a substance will sustain combustion?</p>
+    <label><input type="radio" name="q4" value="0">Flashpoint</label><br>
+    <label><input type="radio" name="q4" value="1">Fire point</label><br>
+    <label><input type="radio" name="q4" value="0">Auto-ignition temperature</label><br>
+    <label><input type="radio" name="q4" value="0">Pyrolysis point</label><br>
+</div>
+
+<div class="question">
+    <p>5. What is pyrolysis?</p>
+    <label><input type="radio" name="q5" value="0">Cooling of gases</label><br>
+    <label><input type="radio" name="q5" value="1">Thermal decomposition into gas or vapour</label><br>
+    <label><input type="radio" name="q5" value="0">Condensation of smoke</label><br>
+    <label><input type="radio" name="q5" value="0">Removal of oxygen</label><br>
+</div>
+
+<div class="question">
+    <p>6. What is an indicator of imminent flashover?</p>
+    <label><input type="radio" name="q6" value="0">Dancing angels</label><br>
+    <label><input type="radio" name="q6" value="0">Rapid dropping of the neutral plane</label><br>
+    <label><input type="radio" name="q6" value="0">Rapid increase in temperature</label><br>
+    <label><input type="radio" name="q6" value="1">All of the above</label><br>
+</div>
+
+<div class="question">
+    <p>7. What can cause a backdraft?</p>
+    <label><input type="radio" name="q7" value="0">Removing fuel</label><br>
+    <label><input type="radio" name="q7" value="1">Introducing oxygen to an oxygen-starved fire</label><br>
+    <label><input type="radio" name="q7" value="0">Cooling the hot gas layer</label><br>
+    <label><input type="radio" name="q7" value="0">Using foam on a fire</label><br>
+</div>
+
+<div class="question">
+    <p>8. Which extinguishment method removes oxygen?</p>
+    <label><input type="radio" name="q8" value="0">Cooling</label><br>
+    <label><input type="radio" name="q8" value="1">Smothering</label><br>
+    <label><input type="radio" name="q8" value="0">Starvation</label><br>
+    <label><input type="radio" name="q8" value="0">Stopping chain reaction</label><br>
+</div>
+
+<div class="question">
+    <p>9. What extinguisher is best for Class F fires?</p>
+    <label><input type="radio" name="q9" value="0">Water</label><br>
+    <label><input type="radio" name="q9" value="0">CO2</label><br>
+    <label><input type="radio" name="q9" value="1">Wet Chemical</label><br>
+    <label><input type="radio" name="q9" value="0">Foam</label><br>
+</div>
+
+<div class="question">
+    <p>10. What does the “A” in PASS stand for?</p>
+    <label><input type="radio" name="q10" value="0">Activate</label><br>
+    <label><input type="radio" name="q10" value="1">Aim</label><br>
+    <label><input type="radio" name="q10" value="0">Attack</label><br>
+    <label><input type="radio" name="q10" value="0">Assess</label><br>
+</div>
+
+<div class="question">
+    <p>11. What type of firefighting is used when a building is lost?</p>
+    <label><input type="radio" name="q11" value="1">Defensive firefighting</label><br>
+    <label><input type="radio" name="q11" value="0">Offensive firefighting</label><br>
+    <label><input type="radio" name="q11" value="0">Direct attack</label><br>
+    <label><input type="radio" name="q11" value="0">Indirect attack</label><br>
+</div>
+
+<div class="question">
+    <p>12. What does indirect attack involve?</p>
+    <label><input type="radio" name="q12" value="0">Spraying water directly onto fuel</label><br>
+    <label><input type="radio" name="q12" value="1">Cooling the hot gas layer with fog spray</label><br>
+    <label><input type="radio" name="q12" value="0">Using foam on flammable liquids</label><br>
+    <label><input type="radio" name="q12" value="0">Ventilating the roof</label><br>
+</div>
+
+     <div class=question>
+        <p>13. What does the “R” in RECEOVES stand for?</p>
+        <label><input type=radio name=q13 value=0>Rescue Equipment</label><br>
+        <label><input type=radio name=q13 value=1>Rescue</label><br>
+        <label><input type=radio name=q13 value=0>Respond</label><br>
+        <label><input type=radio name=q13 value=0>Retreat</label><br>
+    </div>
+
+<div class="question">
+    <p>14. What is water hammer caused by?</p>
+    <label><input type="radio" name="q14" value="1">Turning valves on or off too quickly</label><br>
+    <label><input type="radio" name="q14" value="0">Using dirty water</label><br>
+    <label><input type="radio" name="q14" value="0">Low pump pressure</label><br>
+    <label><input type="radio" name="q14" value="0">High elevation gain</label><br>
+</div>
+
+<div class=question>
+        <p>15. What does the 1st “E” in RECEOVES stand for?</p>
+        <label><input type=radio name=q15 value=0>Eliminate</label><br>
+        <label><input type=radio name=q15 value=0>Emergency</label><br>
+        <label><input type=radio name=q15 value=1>Exposures</label><br>
+        <label><input type=radio name=q15 value=0>Exit</label><br>
+</div>    
+        <button onclick="checkAnswers()">Submit</button>
+    <p id="result"></p>
+</div>
+
+<footer>
+    <p>Disclaimer: This website is for informational purposes only and is not affiliated with any registered training organization (RTO)</p>
+</footer>
+    
+</body>
+</html>
